@@ -1,0 +1,47 @@
+{
+ "date": "29 Kasım 2026 · Pazar",
+ "iso": "2026-11-29",
+ "edition": "ogle",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-kaltehilfe-yer-yetmiyor",
+   "update_of": null,
+   "tag": "ŞEHİR",
+   "style": "kiez",
+   "title": "Kältehilfe doldu: 1.000 yatak yetmiyor",
+   "body": "Berliner Stadtmission'a göre kışlık Kältehilfe'nin yaklaşık 1.000 yatağı yetmiyor; Berlin'de sokakta yaşayan yaklaşık 6.000 kişi var. 17 Kasım'da acil gece barınaklarında doluluk %96,6'ydı. İnsanlar apartman girişlerinde uyuyor.",
+   "etki": "Donan birini görürsen Kältebus: 030 690 333 690 (20.00–02.00). Kendinde değilse önce 112.",
+   "source": "Tagesspiegel (dpa) · Berliner Stadtmission",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-29T08:00"
+  },
+  {
+   "key": "bvg-advent-nostalji-seferleri",
+   "update_of": null,
+   "tag": "BUGÜN",
+   "style": "kiez",
+   "title": "Bugün: 1924 model U-Bahn'la Advent turu",
+   "body": "AG U-Bahn ve Traditionsbus Berlin dört Advent pazarında nostalji turu yapıyor. 1924 ve 1926 model AI tipi vagonlarla Nollendorfplatz'tan U3 hattıyla Krumme Lanke'ye, dönüşte ışıklı Ku'damm üzerinden tarihi çift katlı otobüsle.",
+   "etki": "Kalkışlar Nollendorfplatz'ta 16.00, 17.30 ve 19.00. Bilet 20 €, 6–14 yaş 10 €, daha küçükler ücretsiz.",
+   "source": "BVG · rbb24",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-29T12:05"
+  },
+  {
+   "key": "bu-gece-donan-yagmur-buzlanma",
+   "update_of": null,
+   "tag": "HAVA",
+   "style": "kiez",
+   "title": "Bu gece donan yağmur, sabah sis",
+   "body": "DWD'ye göre 1. Advent'te Dauerfrost sürüyor, en yüksek değerler -2 ile +1 derece. Gece kuzeybatıda hafif, yer yer donan yağmur bekleniyor; ardından yoğun sis geliyor. Gece en düşük -1 ile -4 derece.",
+   "etki": "Akşam dışarı çıkacaksan dönüşte kaldırımlar buz tutabilir, sabah yollar sisli ve kaygan olacak.",
+   "source": "DWD · Tagesspiegel (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-29T07:09"
+  }
+ ]
+}

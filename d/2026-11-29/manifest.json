@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-29",
+ "edition": "sabah",
+ "built": "2026-11-29T07:00:49+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "U2'de kökeni sorulan gence biber gazı",
+   "tag": "GÜVENLİK",
+   "source": "Polizei Berlin · Tagesspiegel (dpa)",
+   "style": "sabah",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "D-Ticket: S-Bahn abonelerine yarın son gün",
+   "tag": "ULAŞIM",
+   "source": "S-Bahn Berlin · Tagesspiegel",
+   "style": "sabah",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Haftanın özeti: elektrik, ısınma, kira",
+   "tag": "ÖZET",
+   "source": "Vattenfall · Tagesspiegel (dpa) · BEW",
+   "style": "sabah",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29/03.jpg"
+  }
+ ]
+}

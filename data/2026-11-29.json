@@ -1,0 +1,44 @@
+{
+ "date": "29 Kasım 2026 · Pazar",
+ "iso": "2026-11-29",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "u2-biber-gazi-irkci-saldiri",
+   "update_of": null,
+   "tag": "GÜVENLİK",
+   "title": "U2'de kökeni sorulan gence biber gazı",
+   "body": "Cumartesi gecesi 03.30'da U2'nin Anton-Wilhelm-Amo-Straße durağında iki kişi 21 yaşındaki bir genç ve arkadaşına nereli olduklarını sordu, biri gence biber gazı sıktı. Saldırganlar kaçtı; Devlet Güvenlik Polisi soruşturuyor.",
+   "etki": "Gece ulaşımda saldırıya uğrar ya da tanık olursan hemen 110'u ara, vagondaki acil butonu kullan.",
+   "source": "Polizei Berlin · Tagesspiegel (dpa)",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-11-28T13:41"
+  },
+  {
+   "key": "deutschlandticket-zam-onay-sbahn-2027",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "D-Ticket: S-Bahn abonelerine yarın son gün",
+   "body": "Deutschlandticket 1 Ocak'tan itibaren 63 yerine 66,80 € olacak. Aboneliğini S-Bahn Berlin ya da Deutsche Bahn'dan alanlar zamma 30 Kasım'a kadar internetten onay vermezse abonelik sona eriyor.",
+   "etki": "Aboneliğin S-Bahn'daysa bugün abo-antrag.de/preisabstimmung'dan onay ver; yoksa Ocak'ta biletsiz kalırsın.",
+   "source": "S-Bahn Berlin · Tagesspiegel",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-26T14:00"
+  },
+  {
+   "key": "haftanin-ozeti-2026-48",
+   "update_of": null,
+   "tag": "ÖZET",
+   "title": "Haftanın özeti: elektrik, ısınma, kira",
+   "body": "Vattenfall temel tarifede elektriğe Şubat'ta zam yapıyor. BEW, Fernwärme fiyatlarının 2027'de büyük ölçüde sabit kalmasını bekliyor. Bakan Hubertz, Berlin'deki kamulaştırma planına karşı federal yasa hazırlığını savundu.",
+   "etki": "Vattenfall temel tarifesindeysen fiyat karşılaştır. Kamulaştırma henüz karar değil, kira sözleşmen geçerli.",
+   "source": "Vattenfall · Tagesspiegel (dpa) · BEW",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-28T16:55"
+  }
+ ]
+}

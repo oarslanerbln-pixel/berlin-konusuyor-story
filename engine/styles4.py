@@ -168,14 +168,14 @@ def kiez(it, meta):
 #pin{{position:absolute;left:0;top:0;z-index:5;display:flex;flex-direction:column;align-items:center}}
 #pin span{{order:-1;background:{RED};color:#fff;font:800 28px PO;letter-spacing:4px;padding:8px 18px;border-radius:6px;margin-bottom:8px;white-space:nowrap}}
 #pin i{{width:4px;height:70px;background:#111}}
-#h{{position:absolute;left:70px;right:70px;top:1060px;font:800 80px/1.08 PO;color:#111;letter-spacing:-1.5px}}
+#h{{position:absolute;left:70px;right:70px;top:960px;font:800 var(--hs,94px)/1.07 PO;color:#111;letter-spacing:-1.5px}}
 .w{{display:inline-block;overflow:hidden;vertical-align:top}}.w span{{display:inline-block}}
-#b{{position:absolute;left:70px;right:70px;font:500 35px/1.46 IN;color:#2a2a2a}}
-.et{{margin-top:22px;border-left:8px solid {RED};background:rgba(200,16,46,.08);padding:14px 20px;font:600 31px/1.4 IN;color:#111}}
-.et b{{display:block;font:800 20px PO;letter-spacing:4px;color:{RED};margin-bottom:4px}}
-#src{{position:absolute;left:70px;font:600 22px IN;letter-spacing:3px;color:#777}}"""
+#b{{position:absolute;left:70px;right:70px;font:500 var(--bs,46px)/1.44 IN;color:#2a2a2a}}
+.et{{margin-top:26px;border-left:10px solid {RED};background:rgba(200,16,46,.08);padding:18px 24px;font:600 var(--es,40px)/1.38 IN;color:#111}}
+.et b{{display:block;font:800 23px PO;letter-spacing:4px;color:{RED};margin-bottom:6px}}
+#src{{position:absolute;left:70px;font:600 26px IN;letter-spacing:3px;color:#777}}"""
     js = r"""
-const $=i=>document.getElementById(i),cv=$('c'),x=cv.getContext('2d'),N=8,S=60,CX=540,CY=500;
+const $=i=>document.getElementById(i),cv=$('c'),x=cv.getContext('2d'),N=8,S=50,CX=540,CY=500;
 const P=(i,j,z)=>[CX+(i-j)*S*.866,CY+(i+j)*S*.5-z];
 const B=[];for(let i=0;i<N;i++)for(let j=0;j<N;j++){const c=i==4&&j==4,d=Math.hypot(i-3.5,j-3.5),park=rnd(i*13+j)<.12;
   B.push({i,j,h:c?0:(park?6:40+rnd(i*7+j*3)*(150-d*12)),park,tw:c,t0:.25+d*.11,col:rnd(i*5+j*11)<.13?'red':'n'})}
@@ -185,19 +185,24 @@ const back=p=>{const c1=1.6,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,
 function box(b,h){const g=.1,i=b.i+g,j=b.j+g,w=1-2*g,c=pal[b.park?'park':b.col];
   fill([P(i,j+w,0),P(i+w,j+w,0),P(i+w,j+w,h),P(i,j+w,h)],c[1]);fill([P(i+w,j,0),P(i+w,j+w,0),P(i+w,j+w,h),P(i+w,j,h)],c[2]);
   fill([P(i,j,h),P(i+w,j,h),P(i+w,j+w,h),P(i,j+w,h)],c[0])}
-const TT=1.5;const tip=P(4.5,4.5,360);const ball=P(4.5,4.5,300);
+const TT=1.5;const tip=P(4.5,4.5,330);const ball=P(4.5,4.5,275);
 const ws=[...document.querySelectorAll('.w span')],TH=2.4,TB=TH+ws.length*.07+.4;window.DUR=Math.max(8,TB+3.6);
+window.fit=()=>{const S0=document.getElementById('s'),h=$('h'),bb=$('b'),e=bb.querySelector('.et');
+  let hs=94,bs=46,es=40;
+  const low=()=>{const hb=h.offsetTop+h.offsetHeight;bb.style.top=(hb+32)+'px';return hb+32+bb.offsetHeight+26+34};
+  for(let k=0;k<24&&low()>1876;k++){hs=Math.max(62,hs-4);bs=Math.max(31,bs-1.5);es=Math.max(27,es-1.3);
+    S0.style.setProperty('--hs',hs+'px');S0.style.setProperty('--bs',bs+'px');S0.style.setProperty('--es',es+'px')}};
 window.SFX=[...B.filter(b=>!b.tw&&rnd(b.i*3+b.j)<.35).map(b=>({t:b.t0+.3,k:'tick',v:.6})),{t:TT+.5,k:'thud',v:.3},{t:2.2,k:'click',v:1}];
 window.render=t=>{x.clearRect(0,0,1080,1920);
   fill([P(0,0,0),P(N,0,0),P(N,N,0),P(0,N,0)],'rgba(0,0,0,.06)');
   B.sort((a,b)=>(a.i+a.j)-(b.i+b.j)).forEach(b=>{if(b.tw){const p=eo(seg(t,TT,TT+.8)),bx=P(4.5,4.5,0);
-      x.fillStyle='#111';x.fillRect(bx[0]-7,bx[1]-360*p,14,360*p);if(p>.75){const q=back(seg(t,TT+.6,TT+1));x.fillStyle='#C8102E';
-      x.beginPath();x.arc(ball[0],ball[1],34*q,0,7);x.fill();x.fillStyle='#111';x.fillRect(tip[0]-2,tip[1]-70*q,4,70*q)}return}
+      x.fillStyle='#111';x.fillRect(bx[0]-7,bx[1]-330*p,14,330*p);if(p>.75){const q=back(seg(t,TT+.6,TT+1));x.fillStyle='#C8102E';
+      x.beginPath();x.arc(ball[0],ball[1],31*q,0,7);x.fill();x.fillStyle='#111';x.fillRect(tip[0]-2,tip[1]-70*q,4,70*q)}return}
     const p=seg(t,b.t0,b.t0+.55);if(p<=0)return;box(b,b.h*back(p))});
-  const pd=seg(t,2.0,2.4),tg=P(5.5,3.5,120);$('pin').style.transform=`translate(${tg[0]-$('pin').offsetWidth/2}px,${tg[1]-120-(1-back(pd))*600}px)`;
+  const pd=seg(t,2.0,2.4),tg=P(5.5,3.5,110);$('pin').style.transform=`translate(${tg[0]-$('pin').offsetWidth/2}px,${tg[1]-110-(1-back(pd))*600}px)`;
   $('pin').style.opacity=pd>0?1:0;
   ws.forEach((w,i)=>{const p=eo(seg(t,TH+i*.07,TH+i*.07+.5));w.style.transform=`translateY(${(1-p)*110}%)`});
-  const hb=$('h').offsetTop+$('h').offsetHeight;$('b').style.top=(hb+30)+'px';$('src').style.top=(hb+30+$('b').offsetHeight+24)+'px';
+  const hb=$('h').offsetTop+$('h').offsetHeight;$('b').style.top=(hb+32)+'px';$('src').style.top=(hb+32+$('b').offsetHeight+26)+'px';
   const pb=eo(seg(t,TB,TB+.7));$('b').style.opacity=pb;$('b').style.transform=`translateY(${(1-pb)*24}px)`;$('src').style.opacity=seg(t,TB+.5,TB+1)};
 """
     return page(body, css, js)

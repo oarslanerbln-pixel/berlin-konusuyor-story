@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-29",
+ "edition": "aksam",
+ "built": "2026-11-29T18:35:55+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Union hocasını gönderdi, Heldt de gidiyor",
+   "tag": "SPOR",
+   "source": "rbb24 · Tagesspiegel (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: S8/S46 Grünau'da kesik, hava 1–3°",
+   "tag": "YARIN",
+   "source": "VIZ Berlin · DWD (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Bu yıl hediyelere daha az mı harcıyorsun?",
+   "tag": "SORU",
+   "source": "Tagesspiegel (dpa) · HDE (ESM)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-29-aksam/03.jpg"
+  }
+ ]
+}

@@ -7,9 +7,10 @@ from styles import STYLES
 from styles3 import STYLES3
 from styles4 import STYLES4
 from styles5 import STYLES5
+from styles6 import STYLES6
 from sfx import synth
 from music import music
-STYLES.update(STYLES3); STYLES.update(STYLES4); STYLES.update(STYLES5)
+STYLES.update(STYLES3); STYLES.update(STYLES4); STYLES.update(STYLES5); STYLES.update(STYLES6)
 
 FPS = 30
 ROTATION = ['bauhaus', 'fallblatt', 'telex']

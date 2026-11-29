@@ -5,10 +5,10 @@
     "ubahn2"
   ],
   "start_month": "2026-11",
-  "_note": "Her baskının sabit stili edition_styles'ta: sabah = 'sabah' (temiz, açık renk), akşam = 'neon'. edition_styles silinirse aylık rotasyon (monthly_styles) devreye girer. Bir habere 'style' yazılırsa o geçerli olur.",
+  "_note": "Her baskının sabit stili edition_styles'ta: sabah = 'prisma_xl' (tam sayfa gazete, ekranı kaplayan çevirme), akşam = 'neon'. edition_styles silinirse aylık rotasyon (monthly_styles) devreye girer. Bir habere 'style' yazılırsa o geçerli olur.",
   "evening_offset": 1,
   "edition_styles": {
-    "sabah": "sabah",
+    "sabah": "prisma_xl",
     "aksam": "neon"
   }
 }

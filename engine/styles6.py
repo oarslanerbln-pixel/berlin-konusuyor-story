@@ -25,17 +25,19 @@ def _index(it, meta):
         f'{(x[:40] + "…") if len(x) > 41 else x}</div>' for j, x in enumerate(tl)) + '</div>')
 
 
-def _sheet(it, meta, words=True, cls='', stamp=True):
+def _sheet(it, meta, words=True, cls='', stamp=True, index=True):
     """The newspaper page itself (full-bleed)."""
     st = it.get('stamp', 'EXTRA' if meta['idx'] == 1 else '') if stamp else ''
     h1 = (' '.join(f'<span class="w"><span>{w}</span></span>' for w in it['title'].split())
           if words else it['title'])
     et = (f'<div class="et"><b>SANA ETKİSİ</b><span>{it["etki"]}</span></div>' if it.get('etki') else '')
+    cls = (cls + ('' if index else ' noix')).strip()
     return (f'<div class="pg {cls}"><div class="mh">Berlin Gündemi</div>'
             f'<div class="dl"><span>SAYI {meta["idx"]:03d}</span><span>{meta["date_long"]}</span>'
             f'<span>BERLİN BASKISI</span></div>'
             f'<div class="kk">{tr_upper(it["tag"])}</div><h1>{h1}</h1>'
-            f'<div class="cols"><p>{it["body"]}</p></div>{et}' + _index(it, meta) +
+            f'<div class="cols"><p>{it["body"]}</p></div>{et}'
+            + (_index(it, meta) if index else '') +
             f'<div class="ft"><span>KAYNAK: {it["source"]}</span><span>@berlin.konusuyor</span></div>'
             + (f'<div class="st">{st}</div>' if st else '') + '</div>')
 
@@ -58,6 +60,7 @@ def _sheet_css(hs, bs, cols, serif_body=True, pad_top=334):
 .et{{margin-top:40px;border:4px double #111;padding:26px 30px;background:rgba(255,255,255,.55)}}
 .et b{{display:block;font:900 23px PF;letter-spacing:6px;color:{RED};margin-bottom:12px}}
 .et span{{font:600 var(--es,38px)/1.42 IN;color:#111}}
+.noix .et{{position:absolute;left:70px;right:70px;bottom:140px;margin:0}}
 .ix{{position:absolute;left:70px;right:70px;bottom:128px;border-top:2px solid #111;padding-top:18px;font:400 27px/1.55 PF;color:#5a5244}}
 .ix b{{display:block;font:900 21px PF;letter-spacing:5px;color:#111;margin-bottom:8px}}
 .ix em{{font:900 27px PF;font-style:normal;color:{RED};display:inline-block;width:38px}}
@@ -70,13 +73,15 @@ def _sheet_css(hs, bs, cols, serif_body=True, pad_top=334):
 
 
 FIT_JS = r"""window.fit=()=>{const S=document.getElementById('s'),pg=document.querySelector('.pg'),
- cols=pg.querySelector('.cols'),et=pg.querySelector('.et'),stop=pg.querySelector('.ix')||pg.querySelector('.ft');
- const last=()=>(et||cols).getBoundingClientRect().bottom;
+ cols=pg.querySelector('.cols'),et=pg.querySelector('.et'),nx=pg.classList.contains('noix');
+ const stop=pg.querySelector('.ix')||((nx&&et)?et:pg.querySelector('.ft'));
+ const last=()=>(nx?cols:(et||cols)).getBoundingClientRect().bottom;
  let hs=HS,bs=BS,es=38;
  for(let k=0;k<26&&last()>stop.getBoundingClientRect().top-30;k++){
    hs=Math.max(66,hs-5);bs=Math.max(28,bs-1.2);es=Math.max(28,es-1);
    S.style.setProperty('--hs',hs+'px');S.style.setProperty('--bs',bs+'px');
    S.style.setProperty('--dc',Math.round(bs*3.1)+'px');S.style.setProperty('--es',es+'px')}};"""
+
 
 SHEET_JS = r"""
 const $=i=>document.getElementById(i),ws=[...document.querySelectorAll('.w span')],ST=document.querySelector('.st');
@@ -122,7 +127,7 @@ def prisma_xl(it, meta):
     stamp = it.get('stamp', 'EXTRA' if meta['idx'] == 1 else '')
     face_a = (f'<div class="fa">{tv(420)}<div class="w1">BERLİN</div><div class="w2">KONUŞUYOR</div>'
               '<div class="w3">HER SABAH 08:30 · GÜNDEM</div></div>')
-    face_b = _sheet(it, meta, words=False, cls='flat', stamp=False)
+    face_b = _sheet(it, meta, words=False, cls='flat', stamp=False, index=False)
     faces = [face_a, face_b, '<div class="fc0"></div>']
     slats = ''.join(
         f'<div class="sl" style="left:{i*W}px">' +
@@ -132,7 +137,7 @@ def prisma_xl(it, meta):
     body = (brand(color='#111', accent=RED, icon_top='#111') + _count(meta, '#6b6354') +
             f'<div id="in">{slats}</div><div id="gl"></div><div id="cone"></div>'
             + (f'<div class="st" id="stamp">{stamp}</div>' if stamp else ''))
-    css = _sheet_css(124, 40, 2) + f"""
+    css = _sheet_css(124, 52, 2) + f"""
 .st{{z-index:9}}
 #s{{background:#0c0c0f}}
 #in{{position:absolute;inset:0;width:{N*W}px;height:{H}px;perspective:3000px;background:#050505;overflow:hidden}}
@@ -156,7 +161,7 @@ def prisma_xl(it, meta):
 const $=i=>document.getElementById(i),sls=[...document.querySelectorAll('.sl')],r=RR;
 const q=s=>document.querySelector(s),ST=$('stamp');
 PAPER_HOOK
-const HS=124,BS=40;
+const HS=124,BS=52;
 FIT_HOOK
 const T0=1.1,STEP=.052,ROT=.8,TS=T0+(sls.length-1)*STEP+ROT+.4;window.DUR=Math.max(12,TS+4.4);
 window.SFX=[{t:0,k:'amb',d:window.DUR},{t:T0,k:'whirr',d:(sls.length-1)*STEP+ROT},

@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-30",
+ "edition": "sabah",
+ "built": "2026-11-30T07:02:11+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Aralık'ta neler değişiyor?",
+   "tag": "ARALIK",
+   "source": "rbb24 · Hürriyet Avrupa · bundesregierung.de",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Haftanın takvimi: sis, ayaz, A9 kapanışı",
+   "tag": "TAKVİM",
+   "source": "DWD · Tagesspiegel (dpa) · rbb24",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Göçün 65. yılı Köln'de sergiyle anıldı",
+   "tag": "TOPLULUK",
+   "source": "Hürriyet Avrupa · Camia Haber",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30/03.jpg"
+  }
+ ]
+}

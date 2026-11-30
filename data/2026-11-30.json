@@ -1,0 +1,44 @@
+{
+ "date": "30 Kasım 2026 · Pazartesi",
+ "iso": "2026-11-30",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "aralik-2026-yenilikler",
+   "update_of": null,
+   "tag": "ARALIK",
+   "title": "Aralık'ta neler değişiyor?",
+   "body": "Taşınanlar artık Berlin'in her yerinde adresini internetten değiştirebiliyor. Benzindeki 17 sentlik indirim yıl sonunda bitiyor; hükümet 2 Aralık'ta tavan fiyatı karara bağlayacak. Birçok sağlık kasası 2027 ek primini açıklıyor.",
+   "etki": "Kasan ek primi artırırsa, zammın geçerli olduğu ayın sonuna kadar kasa değiştirebilirsin.",
+   "source": "rbb24 · Hürriyet Avrupa · bundesregierung.de",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-11-30T06:41"
+  },
+  {
+   "key": "haftanin-takvimi-2026-49",
+   "update_of": null,
+   "tag": "TAKVİM",
+   "title": "Haftanın takvimi: sis, ayaz, A9 kapanışı",
+   "body": "Bugün sisli, 1–3 derece; gece -2'ye düşüyor, yer yer buzlanma var. Salı 2–4, Çarşamba 7 dereceye kadar. A9'da Leipzig yönü Çarşamba'ya kadar geceleri kapalı. 6 Aralık Pazar dükkânlar 13–18 arası açık.",
+   "etki": "Sabah kaldırımlar kaygan olabilir; gece arabayla Leipzig'e gidiyorsan yolculuğu gündüze al.",
+   "source": "DWD · Tagesspiegel (dpa) · rbb24",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-30T05:40"
+  },
+  {
+   "key": "turk-isci-gocu-65-yil-koln",
+   "update_of": null,
+   "tag": "TOPLULUK",
+   "title": "Göçün 65. yılı Köln'de sergiyle anıldı",
+   "body": "Köln Başkonsolosluğu Çalışma Ataşeliği, Maarif Vakfı'nda ilk kuşak işçilerin valizlerini, mektuplarını ve 1961 ehliyetlerini sergiledi. Araştırmacı Yunus Ulusoy'a göre o günden bu yana Türkiye'den 8 milyon kişi geldi.",
+   "etki": "Ailende ilk kuşaktan mektup ya da fotoğraf mı var? DM'den gönder, hikâyeni paylaşalım.",
+   "source": "Hürriyet Avrupa · Camia Haber",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-29T08:03"
+  }
+ ]
+}

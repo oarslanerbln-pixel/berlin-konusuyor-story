@@ -1,0 +1,44 @@
+{
+ "date": "30 Kasım 2026 · Pazartesi",
+ "iso": "2026-11-30",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "union-thorup-yeni-hoca",
+   "update_of": "union-trainer-lustrinelli-entlassung",
+   "tag": "GÜNCELLEME",
+   "title": "Union resmen açıkladı: yeni hoca Thorup",
+   "body": "Dün yalnızca iddiaydı, bugün kesinleşti: Union, Augsburg'un eski hocası Danimarkalı Jess Thorup'u göreve getirdi. Takım 11 haftada 7 puanla sondan ikinci. Thorup, ilk hedefin ligde kalmak olduğunu söyledi.",
+   "etki": "Thorup'un ilk maçı Cumartesi 15.30'da Alte Försterei'de, rakip HSV.",
+   "source": "rbb24 · Tagesspiegel (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-30T11:50"
+  },
+  {
+   "key": "yarin-berlin-2026-12-01",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Estrel Tower açılıyor, Hertha Münih'te",
+   "body": "Sonnenallee'deki 176 metrelik Estrel Tower, Berlin'in ilk gökdeleni, ilk otel misafirlerini alıyor; 43. kattaki bar 2027'de. Hertha 20.45'te Münih'te Bayern'le kupa maçında. Hava kuru, 2–4 derece; gece -2 ve sis.",
+   "etki": "Sabah sise ve buzlanmaya dikkat. Ringbahn'da gece kesintisi Çarşamba 21.30'da Wedding–Schönhauser Allee.",
+   "source": "rbb24 · Tagesspiegel (dpa) · DWD",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-30T18:40"
+  },
+  {
+   "key": "silvester-havai-fisek-yasagi-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Berlin'de havai fişek yasaklanmalı mı?",
+   "body": "İsviçre Pazar günü halk oylamasıyla gürültülü havai fişeği yasakladı. İçişleri Senatörü Spranger, bu hafta Hamburg'daki bakanlar toplantısında eyaletlerin kendi yasağını koyabilmesini isteyecek. Sen ne düşünüyorsun?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Tagesspiegel (dpa) · SRG (Radio Central)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-30T14:57"
+  }
+ ]
+}

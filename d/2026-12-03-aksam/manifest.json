@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-03",
+ "edition": "aksam",
+ "built": "2026-12-03T18:46:43+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Mahkeme: Bisikletliler daha iyi korunmalı",
+   "tag": "ŞEHİR",
+   "source": "Berliner Zeitung · Tagesspiegel",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın akşam Ringbahn ve S46 kesiliyor",
+   "tag": "YARIN",
+   "source": "berlin.de (dpa) · wetterdienst.de",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Berlin'de Türkçe tiyatroya gidiyor musun?",
+   "tag": "SORU",
+   "source": "Ballhaus Prinzenallee · Mimesis",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/03.jpg"
+  }
+ ]
+}

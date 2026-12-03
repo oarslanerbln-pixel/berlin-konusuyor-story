@@ -1,0 +1,44 @@
+{
+ "date": "3 Aralık 2026 · Perşembe",
+ "iso": "2026-12-03",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "vg-berlin-bisiklet-yolu-karari",
+   "update_of": null,
+   "tag": "ŞEHİR",
+   "title": "Mahkeme: Bisikletliler daha iyi korunmalı",
+   "body": "Berlin İdare Mahkemesi bugün dört bisikletlinin davasında karar verdi: Senato, Karlshorst'taki Treskowallee ve Schönhauser Allee'nin kuzeyi için korumalı yol taleplerini yeniden incelemeli. Karar kesin değil.",
+   "etki": "Bu yolları kullanıyorsan: değişiklik hemen gelmez, Senato önce yeniden karar verecek.",
+   "source": "Berliner Zeitung · Tagesspiegel",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-03T14:10"
+  },
+  {
+   "key": "yarin-berlin-2026-12-04",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın akşam Ringbahn ve S46 kesiliyor",
+   "body": "Cuma 21.45'ten Pazartesi 01.30'a kadar S41/S42 Halensee–Westend ve S46 Schöneweide–Neukölln arasında tren yok, yerine otobüs var. Hava kuru, 0–2 derece, gün boyu sis; hafta sonu geceleri hafif don.",
+   "etki": "Hafta sonu Ring'deki yolculuğunu önceden planla; gece ve sabah buzlanmaya dikkat.",
+   "source": "berlin.de (dpa) · wetterdienst.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-03T19:41"
+  },
+  {
+   "key": "turk-alman-tiyatro-festivali-2026-soru",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Berlin'de Türkçe tiyatroya gidiyor musun?",
+   "body": "11. Türk-Alman Tiyatro Festivali bu akşam Gesundbrunnen'deki Ballhaus Prinzenallee'de başladı, 20 Aralık'a kadar sürüyor. Açılış oyunu Almanca altyazılı. Sen Berlin'de Türkçe oyun izliyor musun?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Ballhaus Prinzenallee · Mimesis",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-03T00:00"
+  }
+ ]
+}

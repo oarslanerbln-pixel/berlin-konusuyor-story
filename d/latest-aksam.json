@@ -1,41 +1,41 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-03",
  "edition": "aksam",
- "built": "2026-11-30T18:35:29+00:00",
+ "built": "2026-12-03T18:46:43+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Union resmen açıkladı: yeni hoca Thorup",
-   "tag": "GÜNCELLEME",
-   "source": "rbb24 · Tagesspiegel (dpa)",
+   "title": "Mahkeme: Bisikletliler daha iyi korunmalı",
+   "tag": "ŞEHİR",
+   "source": "Berliner Zeitung · Tagesspiegel",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Estrel Tower açılıyor, Hertha Münih'te",
+   "title": "Yarın akşam Ringbahn ve S46 kesiliyor",
    "tag": "YARIN",
-   "source": "rbb24 · Tagesspiegel (dpa) · DWD",
+   "source": "berlin.de (dpa) · wetterdienst.de",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/02.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Berlin'de havai fişek yasaklanmalı mı?",
+   "title": "Berlin'de Türkçe tiyatroya gidiyor musun?",
    "tag": "SORU",
-   "source": "Tagesspiegel (dpa) · SRG (Radio Central)",
+   "source": "Ballhaus Prinzenallee · Mimesis",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-11-30-aksam/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/03.jpg"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "edition": "aksam",
- "built": "2026-12-03T20:31:50+00:00",
+ "built": "2026-12-03T20:51:39+00:00",
  "needs_approval": true,
  "items": [
   {
@@ -20,7 +20,7 @@
    "title": "Yarın akşam Ringbahn ve S46 kesiliyor",
    "tag": "YARIN",
    "source": "berlin.de (dpa) · wetterdienst.de",
-   "style": "kiez",
+   "style": "salon",
    "sensitive": false,
    "sources_n": 2,
    "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/02.mp4",
@@ -31,7 +31,7 @@
    "title": "Berlin'de Türkçe tiyatroya gidiyor musun?",
    "tag": "SORU",
    "source": "Ballhaus Prinzenallee · Mimesis",
-   "style": "kiez",
+   "style": "salon",
    "sensitive": false,
    "sources_n": 2,
    "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-03-aksam/03.mp4",

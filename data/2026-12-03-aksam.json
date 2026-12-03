@@ -26,7 +26,8 @@
    "source": "berlin.de (dpa) · wetterdienst.de",
    "sources_n": 2,
    "sensitive": false,
-   "published": "2026-12-03T19:41"
+   "published": "2026-12-03T19:41",
+   "style": "kiez"
   },
   {
    "key": "turk-alman-tiyatro-festivali-2026-soru",
@@ -38,7 +39,8 @@
    "source": "Ballhaus Prinzenallee · Mimesis",
    "sources_n": 2,
    "sensitive": false,
-   "published": "2026-12-03T00:00"
+   "published": "2026-12-03T00:00",
+   "style": "kiez"
   }
  ]
 }

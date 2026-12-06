@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-06",
+ "edition": "aksam",
+ "built": "2026-12-06T18:39:41+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Türkiye dahil 8 ülke Berlin'de buluşacak",
+   "tag": "DÜNYA",
+   "source": "t-online (dpa) · CNN Türk",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Sisli sabah, Ring'de gece kesintisi",
+   "tag": "YARIN",
+   "source": "berlin.de (dpa) · meteoblue · wetter.net",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Kışın işe neyle gidiyorsun?",
+   "tag": "SORU",
+   "source": "ZDFheute · t-online (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06-aksam/03.jpg"
+  }
+ ]
+}

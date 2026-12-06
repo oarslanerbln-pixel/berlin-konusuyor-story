@@ -1,0 +1,44 @@
+{
+ "date": "6 Aralık 2026 · Pazar",
+ "iso": "2026-12-06",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "iran-savasi-berlin-disisleri-toplantisi",
+   "update_of": null,
+   "tag": "DÜNYA",
+   "title": "Türkiye dahil 8 ülke Berlin'de buluşacak",
+   "body": "Dışişleri Bakanı Wadephul bugün İslamabad'da duyurdu: 18 Aralık'ta Berlin'de İran savaşına diplomatik çözüm aramak için toplantı yapılacak. Türkiye, Fransa, İngiltere, İtalya, Mısır, Suudi Arabistan ve Pakistan katılıyor.",
+   "etki": "18 Aralık'ta hükümet semtinde güvenlik önlemleri olabilir; resmî duyuruları takip et.",
+   "source": "t-online (dpa) · CNN Türk",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-06T09:55"
+  },
+  {
+   "key": "yarin-berlin-2026-12-07",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Sisli sabah, Ring'de gece kesintisi",
+   "body": "Pazartesi sabah sis ve yer yer donan çisenti bekleniyor, hava -1 ile 2 derece arası. S41/S42 Westend–Beusselstraße arası Pazartesi–Cuma her gece 22.00–01.30 kapalı, yerine otobüs var.",
+   "etki": "Sabah yollarda kayganlığa dikkat; gece Ring'i kullanacaksan otobüs için ek süre ayır.",
+   "source": "berlin.de (dpa) · meteoblue · wetter.net",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-06T19:30"
+  },
+  {
+   "key": "kis-ulasim-tercihi-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Kışın işe neyle gidiyorsun?",
+   "body": "Advent'te hava soğuyor: Salı ve Çarşamba yağmur donmuş zemine düşerse Almanya'nın bazı bölgelerinde yollar kayganlaşabilir. Sen Berlin'de kışın işe ya da okula en çok neyle gidiyorsun: BVG, araba, bisiklet ya da yürüyerek?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "ZDFheute · t-online (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-06T15:16"
+  }
+ ]
+}

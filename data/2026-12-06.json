@@ -1,0 +1,44 @@
+{
+ "date": "6 Aralık 2026 · Pazar",
+ "iso": "2026-12-06",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "silvester-havai-fisek-yasagi-2026",
+   "update_of": "silvester-havai-fisek-yasagi-soru-2026",
+   "tag": "GÜNCELLEME",
+   "title": "Havai fişek: Ülke çapında yasak yok",
+   "body": "İçişleri bakanları cuma günü Hamburg'da Silvester için ülke çapında daha sıkı kurallarda anlaşamadı; konu baharda yeniden ele alınacak. Berlin Belediye Başkanı Wegner ise tüm Almanya'da satış yasağı istiyor.",
+   "etki": "Bu Silvester'de federal kurallar aynı kalıyor; yerel yasak bölgeleri için berlin.de duyurularını izle.",
+   "source": "epd (evangelisch.de) · Tagesspiegel",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-05T00:00"
+  },
+  {
+   "key": "haftanin-ozeti-2026-49",
+   "update_of": null,
+   "tag": "ÖZET",
+   "title": "Haftanın özeti: Ring, bisiklet, tiyatro",
+   "body": "S41/S42 Halensee–Westend ve S46 Schöneweide–Neukölln arası yarın 01.30'a kadar kapalı, yerine otobüs var. Mahkeme, Senato'nun iki bisiklet yolu talebini yeniden incelemesine hükmetti. Türk-Alman Tiyatro Festivali 20 Aralık'a dek sürüyor.",
+   "etki": "Bugün Ring'i kullanacaksan otobüs için ek süre planla; festival programı Ballhaus Prinzenallee'de.",
+   "source": "berlin.de (dpa) · Berliner Zeitung · Ballhaus Prinzenallee",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-03T19:41"
+  },
+  {
+   "key": "chalamet-berlin-turkspor-mac",
+   "update_of": null,
+   "tag": "TOPLULUK",
+   "title": "Chalamet, Berlin Türkspor maçını izledi",
+   "body": "Hollywood yıldızı Timothée Chalamet cuma akşamı Charlottenburg'daki Heckerdamm sahasında Berlin-Liga maçı Berlin Türkspor–Viktoria'yı izledi, Viktoria 4-2 kazandı. Ziyaret, Dune 3'ün Zoo Palast galası öncesiydi.",
+   "etki": "Dune: Part Three 17 Aralık'ta Almanya'da sinemalarda; Türkspor'a destek için maçlarına git.",
+   "source": "Tagesspiegel · t-online (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-05T16:53"
+  }
+ ]
+}

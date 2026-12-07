@@ -1,0 +1,44 @@
+{
+ "date": "7 Aralık 2026 · Pazartesi",
+ "iso": "2026-12-07",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-difteri-asi-cagrisi",
+   "update_of": null,
+   "tag": "SAĞLIK",
+   "title": "Berlin'de difteri vakaları rekor seviyede",
+   "body": "Berlin Aşı Kurulu bugün çağrı yaptı: Kasım sonuna kadar 10 kişi difteriye yakalandı, önceki altı yılın toplamından fazla. Hastaların çoğu evsiz ya da toplu konaklamada yaşıyor; iki kişi hayatını kaybetti.",
+   "etki": "Aşı kartına bak: son difteri aşın 10 yıldan eskiyse aile hekiminde tetanozla birlikte tazelet.",
+   "source": "Berlin Sağlık Senatosu · berlin.de (dpa)",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-07T13:54"
+  },
+  {
+   "key": "yarin-berlin-2026-12-08",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Yağmurlu gün, Grunewald'da av",
+   "body": "Salı yağmurlu, zaman zaman kuvvetli; hava 1–6 derece. Grunewald'da 09.00–12.30 arası av nedeniyle Havelchaussee, Kronprinzessinnenweg ve Königsweg trafiğe kapalı. Çarşamba da yağmur sürüyor.",
+   "etki": "Şemsiyeni al; Grunewald'dan arabayla geçeceksen öğlene kadar başka yol seç.",
+   "source": "wetter.com · Berliner Kurier (DWD)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-07T19:07"
+  },
+  {
+   "key": "bvg-notrufsaeule-guvenlik-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "U-Bahn'da kendini güvende hissediyor musun?",
+   "body": "BVG, acil çağrı sütunlarının etrafındaki renkli zemin işaretlerini 5 istasyona daha getiriyor: Leopoldplatz, Lichtenberg, Hermannstraße, Mehringdamm ve Wilmersdorfer Straße. Butona basan doğrudan güvenlik merkezine bağlanıyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "berlin.de (dpa) · BVG",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-07T09:14"
+  }
+ ]
+}

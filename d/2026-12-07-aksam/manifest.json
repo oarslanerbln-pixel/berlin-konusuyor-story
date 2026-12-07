@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-07",
+ "edition": "aksam",
+ "built": "2026-12-07T18:38:21+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Berlin'de difteri vakaları rekor seviyede",
+   "tag": "SAĞLIK",
+   "source": "Berlin Sağlık Senatosu · berlin.de (dpa)",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Yağmurlu gün, Grunewald'da av",
+   "tag": "YARIN",
+   "source": "wetter.com · Berliner Kurier (DWD)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "U-Bahn'da kendini güvende hissediyor musun?",
+   "tag": "SORU",
+   "source": "berlin.de (dpa) · BVG",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/03.jpg"
+  }
+ ]
+}

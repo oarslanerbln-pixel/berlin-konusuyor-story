@@ -1,41 +1,30 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "edition": "sabah",
- "built": "2026-12-06T07:16:46+00:00",
+ "built": "2026-12-07T07:10:24+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Havai fişek: Ülke çapında yasak yok",
-   "tag": "GÜNCELLEME",
-   "source": "epd (evangelisch.de) · Tagesspiegel",
+   "title": "Veri sızıntısı: Kimseye tek tek haber yok",
+   "tag": "ŞEHİR",
+   "source": "marzahn-hellersdorf.com · Berlin Veri Koruma Görevlisi",
    "style": "prisma_xl",
-   "sensitive": false,
+   "sensitive": true,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Haftanın özeti: Ring, bisiklet, tiyatro",
-   "tag": "ÖZET",
-   "source": "berlin.de (dpa) · Berliner Zeitung · Ballhaus Prinzenallee",
+   "title": "Haftanın takvimi: yağmur ve yeni tarife",
+   "tag": "TAKVİM",
+   "source": "dpa (Berliner Abendblatt) · S-Bahn Berlin",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/02.jpg"
-  },
-  {
-   "idx": 3,
-   "title": "Chalamet, Berlin Türkspor maçını izledi",
-   "tag": "TOPLULUK",
-   "source": "Tagesspiegel · t-online (dpa)",
-   "style": "prisma_xl",
-   "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-06/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07/02.jpg"
   }
  ]
 }

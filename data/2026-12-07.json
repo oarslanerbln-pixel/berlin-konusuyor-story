@@ -1,0 +1,32 @@
+{
+ "date": "7 Aralık 2026 · Pazartesi",
+ "iso": "2026-12-07",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-veri-sizintisi-bildirim",
+   "update_of": null,
+   "tag": "ŞEHİR",
+   "title": "Veri sızıntısı: Kimseye tek tek haber yok",
+   "body": "Eylülde hackerların internete döktüğü Berlin idaresi verilerinden etkilenenler kişisel mektupla değil, çoğunlukla yalnızca resmî ilanla bilgilendirildi. Tagesspiegel analizine göre 540 binden fazla kişi etkilenmiş olabilir.",
+   "etki": "İlgili Senato birimine yazıp verini sor (DSGVO md. 15); şifrelerini değiştir, banka hareketlerini kontrol et.",
+   "source": "marzahn-hellersdorf.com · Berlin Veri Koruma Görevlisi",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-07T06:51"
+  },
+  {
+   "key": "haftanin-takvimi-2026-50",
+   "update_of": null,
+   "tag": "TAKVİM",
+   "title": "Haftanın takvimi: yağmur ve yeni tarife",
+   "body": "Bugün kapalı ve çiseltili, 0–3 derece; sabah yollar kaygan olabilir. Salı 7 dereceye kadar ılık, Çarşamba yağmurlu. 13 Aralık Pazar yeni tarife başlıyor: S1 ve S5 hafta içi yoğun saatlerde 5-5-10 dakika arayla gelecek.",
+   "etki": "S1 ya da S5 ile işe gidiyorsan 14 Aralık'tan itibaren sabah birkaç dakika erken çık.",
+   "source": "dpa (Berliner Abendblatt) · S-Bahn Berlin",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-07T06:14"
+  }
+ ]
+}

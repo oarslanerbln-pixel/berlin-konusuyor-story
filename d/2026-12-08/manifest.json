@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-08",
+ "edition": "sabah",
+ "built": "2026-12-08T07:12:44+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Berlin, Expo 2035'e talip oluyor",
+   "tag": "ŞEHİR",
+   "source": "rbb24 · n-tv (dpa)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "S5'te seyrek sefer: Lichtenberg'de arıza",
+   "tag": "ULAŞIM",
+   "source": "Marzahn-Hellersdorf LIVE (S-Bahn Berlin)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 1,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "EURO 2028 elemesi: Türkiye–Almanya olabilir",
+   "tag": "TOPLULUK",
+   "source": "CNN Türk · fussballdaten.de",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08/03.jpg"
+  }
+ ]
+}

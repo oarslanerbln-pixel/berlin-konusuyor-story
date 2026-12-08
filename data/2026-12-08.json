@@ -1,0 +1,18 @@
+{"iso":"2026-12-08","edition":"sabah","needs_approval":true,
+ "items":[
+  {"key":"berlin-expo-2035-basvuru","update_of":null,"tag":"ŞEHİR",
+   "title":"Berlin, Expo 2035'e talip oluyor",
+   "body":"Senato bugün Dünya Fuarı Expo 2035'e aday olma kararını almayı planlıyor. Favori alan Pankow'daki Buchholz Nord; ancak bölge rüzgâr türbinleri için de ayrılmıştı. Resmî başvuruyu federal hükümet yapmak zorunda.",
+   "etki":"Pankow'un kuzeyinde yaşıyorsan bölgedeki imar planlarını izle; ev sahibi 2028'de belli olacak.",
+   "source":"rbb24 · n-tv (dpa)","sources_n":2,"sensitive":false,"published":"2026-12-08T05:05"},
+  {"key":"s5-sinyal-arizasi-lichtenberg","update_of":null,"tag":"ULAŞIM",
+   "title":"S5'te seyrek sefer: Lichtenberg'de arıza",
+   "body":"Lichtenberg'deki sinyal onarımı yüzünden S5 bu sabah Mahlsdorf ile şehir merkezi arasında yoğun saatte yalnızca 10 dakikada bir çalıştı; Biesdorf ve Mahlsdorf'tan iki sefer iptal edildi. S42 Ring'de de gecikme var.",
+   "etki":"S5 ya da S42 ile çıkacaksan önce S-Bahn uygulamasına bak, Ostkreuz aktarmasına ek süre ayır.",
+   "source":"Marzahn-Hellersdorf LIVE (S-Bahn Berlin)","sources_n":1,"sensitive":false,"published":"2026-12-08T07:19"},
+  {"key":"euro-2028-eleme-kurasi-turkiye","update_of":null,"tag":"TOPLULUK",
+   "title":"EURO 2028 elemesi: Türkiye–Almanya olabilir",
+   "body":"Kurada Türkiye I Grubu'na düştü: Slovakya, San Marino, Azerbaycan ve Uluslar Ligi'ndeki Belçika–Almanya çeyrek finalinin kaybedeni. Almanya bu eşleşmeyi kaybederse Türkiye ile aynı grupta oynayacak.",
+   "etki":"Almanya–Belçika eşleşmesini takip et: kaybeden taraf Türkiye'nin rakibi olacak.",
+   "source":"CNN Türk · fussballdaten.de","sources_n":2,"sensitive":false,"published":"2026-12-07T12:58"}
+ ]}

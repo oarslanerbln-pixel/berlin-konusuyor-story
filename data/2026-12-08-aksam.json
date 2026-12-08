@@ -1,0 +1,44 @@
+{
+ "date": "8 Aralık 2026 · Salı",
+ "iso": "2026-12-08",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-expo-2035-senato-karari",
+   "update_of": "berlin-expo-2035-basvuru",
+   "tag": "GÜNCELLEME",
+   "title": "Expo 2035: Senato niyet beyanını onayladı",
+   "body": "Sabah beklenen karar çıktı: Senato bugün Expo 2035 için niyet beyanını kabul etti. Aday alan Pankow'daki yaklaşık 200 hektarlık Buchholz Nord. Resmî başvuruyu federal hükümet Paris'teki BIE'ye yapmalı; karar 2028'de.",
+   "etki": "Henüz kesin değil: Federal hükümet başvurmazsa süreç durur. Pankow'un kuzeyindeysen planları izle.",
+   "source": "berlin.de (dpa) · Tagesspiegel (dpa)",
+   "sources_n": 1,
+   "sensitive": false,
+   "published": "2026-12-08T13:07"
+  },
+  {
+   "key": "yarin-berlin-2026-12-09",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Yağmur, rüzgâr, Ring'de gece arası",
+   "body": "Çarşamba bulutlu ve yağmurlu; hava 0–6 derece, batıdan zaman zaman sert rüzgâr. S41/S42 Ring hattı Westend–Beusselstraße arasında 22.00–01.30 kapalı, yerine otobüs çalışıyor. Bu kesinti cuma gecesine kadar sürüyor.",
+   "etki": "Şemsiyeni al; gece Ring'le Westend tarafına gideceksen otobüs aktarması için ek süre ayır.",
+   "source": "berlin.de · Berliner Kurier · daswetter.com",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-08T08:39"
+  },
+  {
+   "key": "familienpass-2027-soru",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "FamilienPass 2027'yi aldın mı?",
+   "body": "Berliner FamilienPass 2027 satışta: 6 euro, 17 yaşına kadar çocuğu olan her Berlinli aile gelir şartı olmadan alabiliyor. dm mağazaları, kütüphaneler ve internetten satılıyor; havuz, hayvanat bahçesi ve maç biletinde indirim var.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "kindaling · berlin.de (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-30T00:00"
+  }
+ ]
+}

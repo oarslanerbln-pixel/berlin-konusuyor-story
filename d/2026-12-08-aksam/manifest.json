@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-08",
+ "edition": "aksam",
+ "built": "2026-12-08T18:39:20+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Expo 2035: Senato niyet beyanını onayladı",
+   "tag": "GÜNCELLEME",
+   "source": "berlin.de (dpa) · Tagesspiegel (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 1,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Yağmur, rüzgâr, Ring'de gece arası",
+   "tag": "YARIN",
+   "source": "berlin.de · Berliner Kurier · daswetter.com",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "FamilienPass 2027'yi aldın mı?",
+   "tag": "SORU",
+   "source": "kindaling · berlin.de (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/03.jpg"
+  }
+ ]
+}

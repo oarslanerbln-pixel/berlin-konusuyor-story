@@ -1,41 +1,41 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "edition": "aksam",
- "built": "2026-12-07T18:38:21+00:00",
+ "built": "2026-12-08T18:39:20+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Berlin'de difteri vakaları rekor seviyede",
-   "tag": "SAĞLIK",
-   "source": "Berlin Sağlık Senatosu · berlin.de (dpa)",
+   "title": "Expo 2035: Senato niyet beyanını onayladı",
+   "tag": "GÜNCELLEME",
+   "source": "berlin.de (dpa) · Tagesspiegel (dpa)",
    "style": "neon",
-   "sensitive": true,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/01.jpg"
+   "sensitive": false,
+   "sources_n": 1,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Yağmurlu gün, Grunewald'da av",
+   "title": "Yarın: Yağmur, rüzgâr, Ring'de gece arası",
    "tag": "YARIN",
-   "source": "wetter.com · Berliner Kurier (DWD)",
+   "source": "berlin.de · Berliner Kurier · daswetter.com",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/02.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/02.jpg"
   },
   {
    "idx": 3,
-   "title": "U-Bahn'da kendini güvende hissediyor musun?",
+   "title": "FamilienPass 2027'yi aldın mı?",
    "tag": "SORU",
-   "source": "berlin.de (dpa) · BVG",
+   "source": "kindaling · berlin.de (dpa)",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-07-aksam/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-08-aksam/03.jpg"
   }
  ]
 }

@@ -1,0 +1,44 @@
+{
+ "date": "9 Aralık 2026 · Çarşamba",
+ "iso": "2026-12-09",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "genehmigungsfiktion-kabinet-vwvfg",
+   "update_of": null,
+   "tag": "ALMANYA",
+   "title": "Cevapsız başvuru onaylanmış sayılacak",
+   "body": "Federal kabine bugün bir tasarıyı onayladı: Daire, eksiksiz başvuruya kural olarak 3 ay içinde yanıt vermezse başvuru kabul edilmiş sayılacak. Bir ay içinde belge istenmezse dosya tam sayılıyor. Bazı alanlar hariç; Meclis oylamadı.",
+   "etki": "Şimdilik bir şey değişmedi. Başvuru tarihini ve gönderdiğin belgeleri mutlaka kayıt altında tut.",
+   "source": "Bundesregierung · dpa",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-09T14:15"
+  },
+  {
+   "key": "yarin-berlin-2026-12-10",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Yağmurlu gün, Kanzleramt'ta zirve",
+   "body": "Perşembe kapalı ve yağmurlu, en yüksek 7–8 derece; güneş yok. Öğleden sonra Merz, eyalet başbakanlarıyla Kanzleramt'ta buluşuyor. S41/S42 Westend–Beusselstraße arası 22.00–01.30 kapalı, yerine otobüs var.",
+   "etki": "Şemsiyeni al; gece Ring'le batıya gideceksen otobüs aktarması için ek süre ayır.",
+   "source": "Bundeskanzler.de · berlin.de (dpa) · t-online · donnerwetter.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-09T08:53"
+  },
+  {
+   "key": "resmi-daire-bekleme-suresi-soru",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Resmî dairede en uzun ne kadar bekledin?",
+   "body": "Bürgeramt randevusu, oturum izni, Elterngeld ya da Kindergeld: Birçok başvuru aylar sürebiliyor. Senin en uzun beklediğin başvuru hangisiydi ve ne kadar sürdü? 1 aydan az mı, 1–3 ay mı, yoksa 3 aydan fazla mı?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Berlin Konuşuyor anketi",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-09T19:30"
+  }
+ ]
+}

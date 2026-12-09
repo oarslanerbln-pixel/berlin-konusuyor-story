@@ -1,0 +1,18 @@
+{"iso":"2026-12-09","edition":"sabah","needs_approval":true,
+ "items":[
+  {"key":"sachsen-anhalt-afd-basbakan-siegmund","update_of":null,"tag":"SİYASET",
+   "title":"Sachsen-Anhalt'ta ilk AfD'li başbakan",
+   "body":"AfD adayı Ulrich Siegmund, Sachsen-Anhalt eyalet meclisinde ikinci turda 83 oyun 44'ünü alarak başbakan seçildi. AfD'nin 39 sandalyesi var, yani başka gruplardan da oy aldı. Bir eyalet ilk kez AfD yönetiminde.",
+   "etki":"Berlin'de kurallar değişmiyor. Ayrımcılığa uğrarsan TBB'nin ADNB danışma merkezine ücretsiz başvurabilirsin.",
+   "source":"Landtag Sachsen-Anhalt · ZDFheute","sources_n":2,"sensitive":true,"published":"2026-12-08T10:25"},
+  {"key":"deutschlandticket-sbahn-onay-2027","update_of":null,"tag":"ULAŞIM",
+   "title":"Deutschlandticket: S-Bahn abonelerine uyarı",
+   "body":"Bilet 1 Ocak'tan itibaren aylık 66,80 euro. S-Bahn Berlin abonesi olup yeni fiyata onay vermeyenlerin aboneliği 31 Aralık'ta bitiyor. Onay internetten 29 Aralık'a, telefonla 31 Aralık'a kadar hâlâ mümkün.",
+   "etki":"VBB aboneliğine geçeceksen karar için son gün yarın (10 Aralık). BVG abonelerinin işlem yapması gerekmiyor.",
+   "source":"S-Bahn Berlin · Tagesspiegel","sources_n":2,"sensitive":false,"published":"2026-11-26T15:00"},
+  {"key":"gelsenkirchen-sparkasse-soygunu","update_of":null,"tag":"TOPLULUK",
+   "title":"Gelsenkirchen soygunu: Zarar 150 milyonu aştı",
+   "body":"Sparkasse kasa soygununda mağdurların bildirdiği zarar 150 milyon euroyu geçti; ilk tahmin 30 milyondu. 3.116 mağdurun çoğu Türk. Polis, aranan iki araçtan birinin Berlin plakalı beyaz bir Mercedes Citan olduğunu açıkladı.",
+   "etki":"Soygun sırasında BE-W 2302 plakalı beyaz Citan'ı gördüysen Gelsenkirchen polisine bildir: 0209 365 8112.",
+   "source":"Polizei Gelsenkirchen · DW Türkçe","sources_n":2,"sensitive":true,"published":"2026-12-08T09:43"}
+ ]}

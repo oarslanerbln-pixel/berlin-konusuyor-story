@@ -1,41 +1,41 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-13",
  "edition": "aksam",
- "built": "2026-12-09T18:41:28+00:00",
+ "built": "2026-12-13T18:40:22+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Cevapsız başvuru onaylanmış sayılacak",
-   "tag": "ALMANYA",
-   "source": "Bundesregierung · dpa",
+   "title": "Stadtbahn 6 ay sonra yeniden açıldı",
+   "tag": "GÜNCELLEME",
+   "source": "Tagesspiegel · ZDFheute",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Yağmurlu gün, Kanzleramt'ta zirve",
+   "title": "Yarın: Buzlanma riski, S1/S5'te seyrek sefer",
    "tag": "YARIN",
-   "source": "Bundeskanzler.de · berlin.de (dpa) · t-online · donnerwetter.de",
+   "source": "VIZ Berlin · Berliner Kurier (DWD) · ZDFheute",
    "style": "neon",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/02.jpg"
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Resmî dairede en uzun ne kadar bekledin?",
+   "title": "Bu yıl hediyeye daha az mı harcıyorsun?",
    "tag": "SORU",
-   "source": "Berlin Konuşuyor anketi",
+   "source": "HDE · ZDFheute",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09-aksam/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13-aksam/03.jpg"
   }
  ]
 }

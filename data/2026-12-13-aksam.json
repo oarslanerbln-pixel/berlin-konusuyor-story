@@ -1,0 +1,44 @@
+{
+ "date": "13 Aralık 2026 · Pazar",
+ "iso": "2026-12-13",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "stadtbahn-yeniden-acildi-aralik-2026",
+   "update_of": "stadtbahn-kesinti-kar-23-kasim",
+   "tag": "GÜNCELLEME",
+   "title": "Stadtbahn 6 ay sonra yeniden açıldı",
+   "body": "Yeni: DB, tarifenin değiştiği bugün Stadtbahn'daki yenilemenin bittiğini duyurdu. Haziran ortasından beri kapalı olan Charlottenburg–Ostbahnhof hattında bölgesel ve uzun yol trenleri yeniden şehir merkezinden geçiyor.",
+   "etki": "Yarın yeni tarifenin ilk iş günü: aktarma ve saatler değişmiş olabilir, yola çıkmadan uygulamadan bak.",
+   "source": "Tagesspiegel · ZDFheute",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-13T15:05"
+  },
+  {
+   "key": "yarin-berlin-2026-12-14",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Buzlanma riski, S1/S5'te seyrek sefer",
+   "body": "Pazartesi en fazla 1 derece; öğleden sonra yer yer donan yağmur, gece buzlanma riski. Yeni tarifede S1 ve S5 yoğun saatte 5/5/10 dk aralıkla. A100 Innsbrucker Pl.–Alboinstr. arası Treptow yönü 06–17 tek şerit.",
+   "etki": "S1/S5'te sabah 10 dk beklemeye hazır ol, erken çık. Akşam dönüşte kaymayan ayakkabı giy.",
+   "source": "VIZ Berlin · Berliner Kurier (DWD) · ZDFheute",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-13T13:01"
+  },
+  {
+   "key": "noel-alisveris-butce-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Bu yıl hediyeye daha az mı harcıyorsun?",
+   "body": "HDE'nin 3. Advent öncesi anketine göre perakendecilerin %72'si geçen haftadan memnun değil, %76'sı daha az müşteri gördü. Dernek kişi başı hediye bütçesini yine de geçen yılki gibi 262 € civarında bekliyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "HDE · ZDFheute",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-13T14:51"
+  }
+ ]
+}

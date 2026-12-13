@@ -1,0 +1,44 @@
+{
+ "date": "13 Aralık 2026 · Pazar",
+ "iso": "2026-12-13",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-kar-donan-yagmur-3-advent",
+   "update_of": null,
+   "tag": "HAVA",
+   "title": "3. Advent: Kar, ardından donan yağmur",
+   "body": "DWD'ye göre Berlin'de sabah karla karışık yağmur ve kar bekleniyor, yer yer 3–10 cm yeni kar olabilir. Gün içinde hava 4 dereceye ısınsa da donan yağmur ve çisenti yolları kaygan yapabilir.",
+   "etki": "Noel pazarına ya da işe çıkarken kaymayan ayakkabı giy; araçla yavaş sür, yola ek süre ayır.",
+   "source": "Tagesspiegel (dpa/DWD) · ZDFheute",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-12T10:49"
+  },
+  {
+   "key": "reuter-west-santral-patlama-sesi",
+   "update_of": null,
+   "tag": "ŞEHİR",
+   "title": "Gürültünün kaynağı: Reuter West santrali",
+   "body": "Cumartesi öğlen birçok semtte gök gürültüsünü andıran patlama sesleri duyuldu, polise çok sayıda ihbar geldi. Polise göre ses Siemensstadt'taki Reuter West ısı santralindeki bir arızadan çıktı; tehlike yok.",
+   "etki": "Onarım sürüyor; benzer ses yeniden duyulursa panik yok, 110'u yalnızca gerçek acil durumda ara.",
+   "source": "berlin.de (dpa) · Berliner Zeitung",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-12T14:19"
+  },
+  {
+   "key": "haftanin-ozeti-2026-50",
+   "update_of": null,
+   "tag": "ÖZET",
+   "title": "Haftanın özeti: Organ bağışı, bir veda",
+   "body": "Bundestag çarşamba organ bağışında itiraz modelini kabul etti: 2030'dan itibaren itiraz etmeyen her yetişkin olası bağışçı sayılacak. WDR'de Türkçe yayıncılığın öncüsü Ayşim Alpman 81 yaşında İstanbul'da vefat etti.",
+   "etki": "Bağışçı olmak istemiyorsan itirazını organ bağışı siciline kaydedebilirsin; kural 2030'da başlıyor.",
+   "source": "ZDFheute · epd · Medyascope · DeutschTürk",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-10T10:23"
+  }
+ ]
+}

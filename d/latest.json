@@ -1,41 +1,41 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-13",
  "edition": "sabah",
- "built": "2026-12-09T07:18:10+00:00",
+ "built": "2026-12-13T07:01:59+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Sachsen-Anhalt'ta ilk AfD'li başbakan",
-   "tag": "SİYASET",
-   "source": "Landtag Sachsen-Anhalt · ZDFheute",
-   "style": "prisma_xl",
-   "sensitive": true,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/01.jpg"
-  },
-  {
-   "idx": 2,
-   "title": "Deutschlandticket: S-Bahn abonelerine uyarı",
-   "tag": "ULAŞIM",
-   "source": "S-Bahn Berlin · Tagesspiegel",
+   "title": "3. Advent: Kar, ardından donan yağmur",
+   "tag": "HAVA",
+   "source": "Tagesspiegel (dpa/DWD) · ZDFheute",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/02.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Gürültünün kaynağı: Reuter West santrali",
+   "tag": "ŞEHİR",
+   "source": "berlin.de (dpa) · Berliner Zeitung",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Gelsenkirchen soygunu: Zarar 150 milyonu aştı",
-   "tag": "TOPLULUK",
-   "source": "Polizei Gelsenkirchen · DW Türkçe",
+   "title": "Haftanın özeti: Organ bağışı, bir veda",
+   "tag": "ÖZET",
+   "source": "ZDFheute · epd · Medyascope · DeutschTürk",
    "style": "prisma_xl",
    "sensitive": true,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-09/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/03.jpg"
   }
  ]
 }

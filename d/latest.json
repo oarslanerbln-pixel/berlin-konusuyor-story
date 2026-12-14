@@ -1,41 +1,30 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "edition": "sabah",
- "built": "2026-12-13T07:01:59+00:00",
+ "built": "2026-12-14T07:16:22+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "3. Advent: Kar, ardından donan yağmur",
-   "tag": "HAVA",
-   "source": "Tagesspiegel (dpa/DWD) · ZDFheute",
+   "title": "Buzlanma: Gece 18 kayma kazası",
+   "tag": "GÜNCELLEME",
+   "source": "Tagesspiegel (dpa) · Nordkurier (DWD)",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-14/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-14/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Gürültünün kaynağı: Reuter West santrali",
-   "tag": "ŞEHİR",
-   "source": "berlin.de (dpa) · Berliner Zeitung",
+   "title": "Haftanın takvimi: grev, zirve, tatil",
+   "tag": "TAKVİM",
+   "source": "Polizei Berlin · dpa · Hürriyet Daily News",
    "style": "prisma_xl",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/02.jpg"
-  },
-  {
-   "idx": 3,
-   "title": "Haftanın özeti: Organ bağışı, bir veda",
-   "tag": "ÖZET",
-   "source": "ZDFheute · epd · Medyascope · DeutschTürk",
-   "style": "prisma_xl",
-   "sensitive": true,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-13/03.jpg"
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-14/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-14/02.jpg"
   }
  ]
 }

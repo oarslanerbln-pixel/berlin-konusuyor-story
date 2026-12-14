@@ -1,0 +1,44 @@
+{
+ "date": "14 Aralık 2026 · Pazartesi",
+ "iso": "2026-12-14",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "kira-hukuku-reformu-koalisyon-uzlasi",
+   "update_of": null,
+   "tag": "KİRA",
+   "title": "Kira reformunda koalisyon anlaştı",
+   "body": "CDU/CSU ve SPD bugün kira paketinde uzlaştı: Süreli kira en fazla 6 ay, mobilya zammına net sınır, endeksli kiraya sıkı kural. Kira borcu davası açılınca 2 ay içinde ödeyen kiracı fesihten bir kez kurtulabilecek.",
+   "etki": "Bundestag bu hafta oylayacak. Mobilyalı ya da süreli kiradaysan sözleşmeni sakla, kararı takip et.",
+   "source": "dpa-AFX · Federal Adalet Bakanlığı",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-14T17:43"
+  },
+  {
+   "key": "yarin-berlin-2026-12-15",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Ilık ve yağmurlu, Ring'de gece arası",
+   "body": "Salı 7–10 derece, bulutlu, yer yer yağmur ve çisenti; buz riski azalıyor. A100'de Alboinstr.–Innsbrucker Pl. arası Wedding yönü öğleden sonraya dek tek şerit. 22:00–01:30 S41/S42 Westend–Beusselstr. arası yok, yerine otobüs.",
+   "etki": "Sabah A100'de Wedding yönüne ek süre ayır. Gece Westend'de Ringbahn yerine otobüse bin.",
+   "source": "Tagesspiegel (dpa/DWD) · Nordkurier · Berliner Kurier · Berliner Zeitung",
+   "sources_n": 4,
+   "sensitive": false,
+   "published": "2026-12-14T19:16"
+  },
+  {
+   "key": "yilbasi-tatili-turkiye-seyahat-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Yılbaşı tatilinde Türkiye'ye gidiyor musun?",
+   "body": "Berlin'de okullar 23 Aralık–2 Ocak arası tatilde. KAYAK'ın tatil analizine göre incelenen rotalarda 19 yerine 21 Aralık'ta yola çıkmak uçuşu %22'ye kadar ucuzlatabiliyor. Sen bu yıl Türkiye'de mi, Berlin'de mi?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Berlin okul tatil takvimi · KAYAK",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-14T19:45"
+  }
+ ]
+}

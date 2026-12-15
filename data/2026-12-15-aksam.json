@@ -1,0 +1,44 @@
+{
+ "date": "15 Aralık 2026 · Salı",
+ "iso": "2026-12-15",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "sachsen-anhalt-remigration-koordinasyon-birimi",
+   "update_of": "sachsen-anhalt-afd-basbakan-siegmund",
+   "tag": "GÜNCELLEME",
+   "title": "Siegmund'dan 'Remigration' birimi kararı",
+   "body": "Yeni gelişme: AfD'li Başbakan Siegmund bugünkü ilk hükümet bildirisinde Başbakanlık'ta derhal bir 'Remigration' koordinasyon birimi kurulacağını açıkladı. Birim, ülkeyi terk etmesi gerekenlerin dönüşünü hızlandıracak.",
+   "etki": "Karar yalnızca Sachsen-Anhalt eyaletini bağlıyor; Berlin'deki oturum işlemlerini değiştirmiyor.",
+   "source": "Volksstimme (dpa) · Sachsen-Anhalt Eyalet Hükümeti",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-15T14:06"
+  },
+  {
+   "key": "yarin-berlin-2026-12-16",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Mitte'de grev yürüyüşü, S1'de aktarma",
+   "body": "Çarşamba 5–9 derece, bulutlu, yağış beklenmiyor. 11:00–15:00 Charité çalışanları Luisenstr.'den Friedrichstr. üzerinden Abgeordnetenhaus'a yürüyor. 22:00–01:30 S1/S2/S25 Gesundbrunnen–Bornholmer Str. arası 20 dakikada bir mekik.",
+   "etki": "Öğlen Mitte'de otobüs ve araçla gecikmeye hazır ol. Gece kuzeye gideceksen Gesundbrunnen'de aktarma yap.",
+   "source": "Berliner Kurier · berlin.de · wetter.com",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-15T18:59"
+  },
+  {
+   "key": "ber-taksi-sabit-fiyat-soru-2027",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "BER'den eve nasıl dönüyorsun?",
+   "body": "Senato kararını verdi: 1 Ocak'tan itibaren Berlin taksileri BER'de müşteri bekleyemeyecek; taksi uygulama ya da telefonla sabit fiyata önceden çağrılacak. Fiyat normal tarifenin %10 altı ile %20 üstü arasında. Taksi mi, tren mi?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "t-online · Berliner Kurier",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-15T17:49"
+  }
+ ]
+}

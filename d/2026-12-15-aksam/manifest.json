@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-15",
+ "edition": "aksam",
+ "built": "2026-12-15T18:42:56+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Siegmund'dan 'Remigration' birimi kararı",
+   "tag": "GÜNCELLEME",
+   "source": "Volksstimme (dpa) · Sachsen-Anhalt Eyalet Hükümeti",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Mitte'de grev yürüyüşü, S1'de aktarma",
+   "tag": "YARIN",
+   "source": "Berliner Kurier · berlin.de · wetter.com",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "BER'den eve nasıl dönüyorsun?",
+   "tag": "SORU",
+   "source": "t-online · Berliner Kurier",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15-aksam/03.jpg"
+  }
+ ]
+}

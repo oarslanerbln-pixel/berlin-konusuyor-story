@@ -1,0 +1,44 @@
+{
+ "date": "15 Aralık 2026 · Salı",
+ "iso": "2026-12-15",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "neukolln-belediye-baskani-secimi-abed",
+   "update_of": null,
+   "tag": "SİYASET",
+   "title": "Neukölln: Abed çarşamba aday, çoğunluk yok",
+   "body": "Linke'nin adayı Ahmed Abed çarşamba akşamı ilçe meclisinde belediye başkanlığına aday oluyor. 55 sandalyede 28 oy gerekiyor; Linke'nin 19 sandalyesi var. Yeşiller ve SPD destek vermeyeceklerini açıkladı.",
+   "etki": "Neukölln'de oturuyorsan: Abed seçilmezse SPD'li Martin Hikel görevde kalıyor, yeni tarih belirlenebilir.",
+   "source": "Tagesspiegel (dpa) · taz",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-14T19:00"
+  },
+  {
+   "key": "bugun-berlin-trafik-2026-12-15",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "Bugün: Grunewald'da av, akşam yürüyüş",
+   "body": "09:00–12:30 Havelchaussee, Kronprinzessinnenweg ve Königsweg yaban domuzu avı için trafiğe kapalı. 19:00–24:00 Friedrichshain'de Wismarplatz'dan Eldenaer Str.'ye yürüyüş var. 22:00'den sonra S1/S2/S25 Wollankstr.'de durmuyor.",
+   "etki": "Grunewald'dan geçeceksen öğleden sonraya bırak. Akşam Friedrichshain'de araç ve otobüslerde gecikme olabilir.",
+   "source": "Berliner Kurier · Polizei Berlin",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-14T19:16"
+  },
+  {
+   "key": "rusya-ukrayna-tatil-ateskesi-aralik",
+   "update_of": null,
+   "tag": "DÜNYA",
+   "title": "Rusya tatil ateşkeslerini doğruladı",
+   "body": "Rusya Savunma Bakanlığı, Putin'in üç ateşkesi onayladığını açıkladı: 24–26 Aralık, 31 Aralık–2 Ocak ve 6–8 Ocak. Kiev de bu tarihleri desteklemişti. 1.702'ye 1.702 esir takası için anlaşma tamam, tarih açıklanmadı.",
+   "etki": "İlk ateşkes Moskova saatiyle 24 Aralık 00:01'de, yani Berlin saatiyle 23 Aralık 22:01'de başlıyor.",
+   "source": "CBS News · UNITED24 · dpa-AFX",
+   "sources_n": 3,
+   "sensitive": true,
+   "published": "2026-12-14T16:19"
+  }
+ ]
+}

@@ -1,41 +1,41 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "edition": "sabah",
- "built": "2026-12-15T07:08:59+00:00",
+ "built": "2026-12-16T07:07:48+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Neukölln: Abed çarşamba aday, çoğunluk yok",
-   "tag": "SİYASET",
-   "source": "Tagesspiegel (dpa) · taz",
+   "title": "Berlin-Ticket S için dijital kart geliyor",
+   "tag": "SOSYAL",
+   "source": "berlin.de (Senatskanzlei)",
    "style": "prisma_xl",
-   "sensitive": true,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/01.jpg"
+   "sensitive": false,
+   "sources_n": 1,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Bugün: Grunewald'da av, akşam yürüyüş",
-   "tag": "ULAŞIM",
-   "source": "Berliner Kurier · Polizei Berlin",
+   "title": "Berlin bütçesinde 3,4 milyar euroluk açık",
+   "tag": "BÜTÇE",
+   "source": "berlin.de · Tempelhof-Schöneberg Zeitung",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/02.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Rusya tatil ateşkeslerini doğruladı",
-   "tag": "DÜNYA",
-   "source": "CBS News · UNITED24 · dpa-AFX",
+   "title": "İltica davaları için ortak araştırma birimi",
+   "tag": "GÖÇ",
+   "source": "Volksstimme (dpa) · taz",
    "style": "prisma_xl",
-   "sensitive": true,
-   "sources_n": 3,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-15/03.jpg"
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16/03.jpg"
   }
  ]
 }

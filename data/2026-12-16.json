@@ -1,0 +1,44 @@
+{
+ "date": "16 Aralık 2026 · Çarşamba",
+ "iso": "2026-12-16",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "fairgnugen-pass-berlin-ticket-s-2027",
+   "update_of": null,
+   "tag": "SOSYAL",
+   "title": "Berlin-Ticket S için dijital kart geliyor",
+   "body": "Senato kararı: Düşük gelirliler için QR kodlu dijital 'Fairgnügen-Pass' 1 Mart 2027'de başvuruya açılıyor. Berlin-Ticket S ve müze, tiyatro, havuz gibi 400'ü aşkın indirim için kanıt olacak.",
+   "etki": "30 Nisan'a kadar eski belgeler geçerli, 1 Mayıs'tan sonra yalnızca bu kart. Yardım alıyorsan Mart'ta başvur.",
+   "source": "berlin.de (Senatskanzlei)",
+   "sources_n": 1,
+   "sensitive": false,
+   "published": "2026-12-15T14:00"
+  },
+  {
+   "key": "berlin-butce-acigi-statusbericht-aralik-2026",
+   "update_of": null,
+   "tag": "BÜTÇE",
+   "title": "Berlin bütçesinde 3,4 milyar euroluk açık",
+   "body": "Maliye Senatörü Evers'in raporuna göre 2026'da gelir yaklaşık 39,1, gider 42,5 milyar euro. Mülteci giderleri 382 milyon, ilçelere aktarım 637 milyon euro planı aştı. Evers tabloyu son derece ciddi buluyor.",
+   "etki": "Yeni harcama sözü yok, mevcut harcamalar kısılacak: İlçe hizmetlerindeki tasarruf tartışmalarını izle.",
+   "source": "berlin.de · Tempelhof-Schöneberg Zeitung",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-15T15:00"
+  },
+  {
+   "key": "berlin-brandenburg-iltica-dokumantasyon-birimi",
+   "update_of": null,
+   "tag": "GÖÇ",
+   "title": "İltica davaları için ortak araştırma birimi",
+   "body": "Berlin ve Brandenburg, Charlottenburg'daki Yüksek İdare Mahkemesi'nde ortak bir birim kuruyor: Menşe ülkelerdeki durumu hakimler yerine araştıracak. İltica davaları şu an ortalama yaklaşık 17 ay sürüyor.",
+   "etki": "Davası süren tanıdığın varsa: Amaç süreyi kısaltmak. Birim 2 yıl denenecek, sonra kalıcı olabilir.",
+   "source": "Volksstimme (dpa) · taz",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-15T14:23"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-16",
+ "edition": "aksam",
+ "built": "2026-12-16T18:35:41+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Neukölln: Abed belediye başkanı seçilemedi",
+   "tag": "GÜNCELLEME",
+   "source": "Tagesspiegel (dpa) · Berliner Zeitung",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Ilık ve kuru, A100'de gece kapanış",
+   "tag": "YARIN",
+   "source": "t-online · secretberlin · DWD/FU Berlin",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Beyaz Noel mi, ılık kış mı?",
+   "tag": "SORU",
+   "source": "Berliner Zeitung (DWD) · FU Berlin",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-16-aksam/03.jpg"
+  }
+ ]
+}

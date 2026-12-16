@@ -1,0 +1,44 @@
+{
+ "date": "16 Aralık 2026 · Çarşamba",
+ "iso": "2026-12-16",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "neukolln-abed-ilk-tur-secilemedi",
+   "update_of": "neukolln-belediye-baskani-secimi-abed",
+   "tag": "GÜNCELLEME",
+   "title": "Neukölln: Abed belediye başkanı seçilemedi",
+   "body": "Yeni gelişme: Linke adayı Ahmed Abed bu akşam ilçe meclisinde 21 evet, 29 hayır, 2 çekimser oy aldı; gereken 28 oydu. Yeni tur planlanmadı. İsrail hakkındaki sözleri nedeniyle CDU, SPD ve Yeşiller destek vermedi.",
+   "etki": "Yeni seçime kadar Martin Hikel (SPD) görevi yürütüyor. Linke'nin yeni aday çıkarıp çıkarmayacağını izle.",
+   "source": "Tagesspiegel (dpa) · Berliner Zeitung",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-16T18:38"
+  },
+  {
+   "key": "yarin-berlin-2026-12-17",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Ilık ve kuru, A100'de gece kapanış",
+   "body": "Perşembe 3–8 derece, bulutlu, yağış beklenmiyor. Westendbrücke çalışması: A100 Funkturm–Spandauer Damm arası 21:00'den Cuma 05:00'e kapalı. Cuma ~22:00'den Pazartesi 01:30'a S41/S42/S46 Halensee–Westend arası yok.",
+   "etki": "Gece Charlottenburg'dan geçeceksen başka yol seç. Hafta sonu Ringbahn yerine yedek otobüs var.",
+   "source": "t-online · secretberlin · DWD/FU Berlin",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-16T18:30"
+  },
+  {
+   "key": "beyaz-noel-ilik-kis-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Beyaz Noel mi, ılık kış mı?",
+   "body": "DWD verilerine göre Berlin'de 1991–2020 arasında yılların yalnızca %6,7'sinde beyaz Noel yaşandı. Bu yıl da ovalarda kar şansı neredeyse yok, yarın 8 dereceye kadar ılık. Sen hangisini tercih edersin?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Berliner Zeitung (DWD) · FU Berlin",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-13T16:07"
+  }
+ ]
+}

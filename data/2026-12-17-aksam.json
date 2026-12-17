@@ -1,0 +1,44 @@
+{
+ "date": "17 Aralık 2026 · Perşembe",
+ "iso": "2026-12-17",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "mietrecht-reform-bundestag-kabul",
+   "update_of": "mietrecht-reform-bundestag-oylama",
+   "tag": "GÜNCELLEME",
+   "title": "Kira reformu Meclis'ten geçti",
+   "body": "Yeni gelişme: Federal Meclis kira reformunu bugün CDU/CSU ve SPD oylarıyla kabul etti. Süreli kira en çok 6+4 ay; eşya zammı ayrı gösterilmeli. Berlin gibi yerlerde Indexmiete'de %3'ü aşan artışın yarısı yansıtılamaz.",
+   "etki": "Kira borcunda fesih bir kez, dava tebliğinden sonra 2 ayda ödeyerek önlenebilir. Yürürlük tarihi belli değil.",
+   "source": "Tagesspiegel · Handelsblatt (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-17T10:24"
+  },
+  {
+   "key": "yarin-berlin-2026-12-18",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Bulutlu ve kuru, Ringbahn'da ara",
+   "body": "Cuma 4–7 derece, bulutlu, çoğunlukla kuru. Friedrichshagen'de Bölschestraße Noel pazarı için 06:00'dan Pazar gece yarısına araçlara kapalı. 21:45'ten Pazartesi 01:30'a S41/S42/S46 Halensee–Westend arası yedek otobüs.",
+   "etki": "Mitte'de 13:00 Werderscher Markt ve 18:00 Torstraße'de gösteri var; o saatlerde ek süre hesapla.",
+   "source": "Berliner Kurier · secretberlin · Tagesspiegel (dpa/DWD)",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-17T18:30"
+  },
+  {
+   "key": "kira-sozlesmesi-turu-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Kira sözleşmen hangi türde?",
+   "body": "Bugün kabul edilen reform en çok eşyalı, süreli ve endeksli (Indexmiete) sözleşmeleri değiştiriyor. Senin sözleşmen hangisi: normal, Indexmiete, yoksa eşyalı ya da süreli mi?",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Handelsblatt (dpa) · Tagesspiegel",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-17T10:24"
+  }
+ ]
+}

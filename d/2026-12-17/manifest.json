@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "edition": "sabah",
+ "built": "2026-12-17T07:12:37+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Kira reformu bugün Meclis'te oylanıyor",
+   "tag": "GÜNCELLEME",
+   "source": "t-online (dpa-AFX) · RND",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Marzahn: Yeni köprüler açık, bir geçiş kapalı",
+   "tag": "ULAŞIM",
+   "source": "rbb24 · Marzahn-Hellersdorf LIVE · Berliner Echo",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Dijital ehliyet: Oturum kartı yetmiyor",
+   "tag": "TOPLULUK",
+   "source": "tagesschau · avrupadan (BMV)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/03.jpg"
+  }
+ ]
+}

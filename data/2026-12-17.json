@@ -1,0 +1,44 @@
+{
+ "date": "17 Aralık 2026 · Perşembe",
+ "iso": "2026-12-17",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "mietrecht-reform-bundestag-oylama",
+   "update_of": "kira-hukuku-reformu-koalisyon-uzlasi",
+   "tag": "GÜNCELLEME",
+   "title": "Kira reformu bugün Meclis'te oylanıyor",
+   "body": "Yeni gelişme: Federal Meclis, koalisyonun uzlaştığı kira reformunu bugün saat 9'da oyluyor. Kira frenini delen eşyalı ve kısa süreli sözleşmelere sıkı kural geliyor; birikmiş kirayı 2 ayda ödeyen kiracı fesihten kurtulabilecek.",
+   "etki": "Eşyalı ya da süreli kiradaysan sözleşmene bak. Kira borcun varsa iki aylık süreyi aklında tut.",
+   "source": "t-online (dpa-AFX) · RND",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-17T00:01"
+  },
+  {
+   "key": "marzahner-knoten-yeni-kopruler-aralik-2026",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "Marzahn: Yeni köprüler açık, bir geçiş kapalı",
+   "body": "Landsberger Allee'deki iki yeni köprü trafiğe açıldı, şimdilik her yönde tek şerit. Märkische Allee'den şehir içine doğru Landsberger Allee'ye geçiş ise 16 Aralık'tan Haziran 2027 sonuna kadar kapalı.",
+   "etki": "B158 ile Lichtenberg ya da merkeze gidiyorsan sapma yolunu izle, sabahları ek süre hesapla.",
+   "source": "rbb24 · Marzahn-Hellersdorf LIVE · Berliner Echo",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-16T19:01"
+  },
+  {
+   "key": "dijital-ehliyet-ikfz-app-baslangic",
+   "update_of": null,
+   "tag": "TOPLULUK",
+   "title": "Dijital ehliyet: Oturum kartı yetmiyor",
+   "body": "Ehliyet artık KBA'nın ücretsiz i-Kfz uygulamasında. Gerekenler: çevrim içi işlevi açık Alman kimlik kartı ve NFC'li telefon. Yalnızca oturum kartı olanlar şimdilik yükleyemiyor; Bakanlık bir çözüm üzerinde çalışıyor.",
+   "etki": "Dijital ehliyet yalnızca Almanya'da geçerli. Arabayla Türkiye'ye gideceksen kart ehliyetini yanına al.",
+   "source": "tagesschau · avrupadan (BMV)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-16T11:48"
+  }
+ ]
+}

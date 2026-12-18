@@ -1,0 +1,44 @@
+{
+ "date": "18 Aralık 2026 · Cuma",
+ "iso": "2026-12-18",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "bundesrat-aralik-2026-elektrik-akaryakit",
+   "update_of": null,
+   "tag": "EKONOMİ",
+   "title": "Federal Konsey bugün: Elektrik ve benzin",
+   "body": "Eyaletlerin oyu bugün 66 maddede. Bütçe paketinde elektrik vergisinin 1 Ocak'tan kWh başına 2,05'ten 0,1 sente inmesi var. Akaryakıta tavan fiyat yasası için bir komisyon uzlaşma kurulunu öneriyor.",
+   "etki": "Paket geçerse elektrik faturan 2027'de biraz hafifler. Benzin tavanı bugün ertelenebilir.",
+   "source": "Bundesrat · ad-hoc-news (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-16T06:02"
+  },
+  {
+   "key": "hafta-sonu-berlin-4-advent-2026",
+   "update_of": null,
+   "tag": "HAFTA SONU",
+   "title": "Hafta sonu: Kuru Cumartesi, yağışlı Pazar",
+   "body": "Cumartesi 5–8 derece, akşam batıdan hafif yağmur. Pazar 4–7 derece, bulutlu, yer yer yağış. Westend'de Preußenallee'deki Noel pazarı yalnızca 19–20 Aralık'ta, 12:00–20:00 arası açık; giriş ücretsiz.",
+   "etki": "Pazar için şemsiye al. Westend pazarına en yakın durak U2 Neu-Westend (yaklaşık 400 m).",
+   "source": "Nordkurier (dpa/DWD) · berlin.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-18T06:19"
+  },
+  {
+   "key": "agg-reform-bundestag-kabul-2026",
+   "update_of": null,
+   "tag": "HAKLAR",
+   "title": "Ayrımcılığa itiraz süresi 4 aya çıkıyor",
+   "body": "Federal Meclis eşit muamele yasası AGG'nin reformunu dün kabul etti. Ayrımcılığa itiraz süresi 2 aydan 4 aya uzuyor. Ev kiralamada yeni özel ayrımcılık yasağı geliyor; algoritmayla yapılan ayrımcılık da kapsamda.",
+   "etki": "Yürürlük tarihi henüz belli değil. Sonra: İş ya da evde ayrımcılığa 4 ay içinde yazılı itiraz et.",
+   "source": "Bundestag · DeutschTürk",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-17T12:49"
+  }
+ ]
+}

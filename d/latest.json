@@ -1,41 +1,41 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition": "sabah",
- "built": "2026-12-17T07:12:37+00:00",
+ "built": "2026-12-18T07:08:10+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Kira reformu bugün Meclis'te oylanıyor",
-   "tag": "GÜNCELLEME",
-   "source": "t-online (dpa-AFX) · RND",
+   "title": "Federal Konsey bugün: Elektrik ve benzin",
+   "tag": "EKONOMİ",
+   "source": "Bundesrat · ad-hoc-news (dpa)",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Marzahn: Yeni köprüler açık, bir geçiş kapalı",
-   "tag": "ULAŞIM",
-   "source": "rbb24 · Marzahn-Hellersdorf LIVE · Berliner Echo",
-   "style": "prisma_xl",
-   "sensitive": false,
-   "sources_n": 3,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/02.jpg"
-  },
-  {
-   "idx": 3,
-   "title": "Dijital ehliyet: Oturum kartı yetmiyor",
-   "tag": "TOPLULUK",
-   "source": "tagesschau · avrupadan (BMV)",
+   "title": "Hafta sonu: Kuru Cumartesi, yağışlı Pazar",
+   "tag": "HAFTA SONU",
+   "source": "Nordkurier (dpa/DWD) · berlin.de",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-17/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Ayrımcılığa itiraz süresi 4 aya çıkıyor",
+   "tag": "HAKLAR",
+   "source": "Bundestag · DeutschTürk",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18/03.jpg"
   }
  ]
 }

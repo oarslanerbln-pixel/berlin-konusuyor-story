@@ -1,0 +1,44 @@
+{
+ "date": "18 Aralık 2026 · Cuma",
+ "iso": "2026-12-18",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "bundesrat-aralik-2026-onay-elektrik-akaryakit",
+   "update_of": "bundesrat-aralik-2026-elektrik-akaryakit",
+   "tag": "GÜNCELLEME",
+   "title": "Konsey onayladı: Elektrik vergisi iniyor",
+   "body": "Yeni gelişme: Eyaletler paketi bugün onayladı. Elektrik vergisi 1 Ocak'tan kWh başına 2,05'ten 0,1 sente iniyor, şimdilik bir yıl için. Akaryakıt tavan fiyatı uzlaşma kuruluna gitmedi; 6 Ocak'tan uygulanabilecek.",
+   "etki": "Elektrik faturan Ocak'tan biraz düşer. Benzinde 'günde tek zam, 12:00'de' kuralı yıl sonunda kalkıyor.",
+   "source": "Bundesregierung · Tagesspiegel (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-18T12:04"
+  },
+  {
+   "key": "yarin-berlin-2026-12-19",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: İki yürüyüş ve Uber Arena konseri",
+   "body": "Cumartesi 14:00–17:00 Rathaus Neukölln'den Sonnenallee, Hermannplatz ve Kottbusser Tor üzerinden Oranienplatz'a yürüyüş. 15:00–19:00 Friedrichshain'de Frankfurter Allee ve Boxhagener Str. çevresinde gösteri.",
+   "etki": "19:00'da Uber Arena'da Bonez MC & RAF Camora konseri: Warschauer Str. ve Oberbaumbrücke'de yoğunluk bekle.",
+   "source": "Berliner Kurier (VIZ) · berlin.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-18T18:30"
+  },
+  {
+   "key": "organ-bagisi-itiraz-cozumu-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Organ bağışı kararını kayda geçirdin mi?",
+   "body": "Federal Konsey bugün onayladı: 1 Ocak 2030'dan itibaren hayattayken itiraz etmeyen yetişkinler olası bağışçı sayılacak. İtiraz yazılı ya da Organspende-Register'da yapılabiliyor, gerekçe istenmiyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "AFP · dpa-AFX",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-18T15:02"
+  }
+ ]
+}

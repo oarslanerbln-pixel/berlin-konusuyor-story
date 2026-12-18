@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-18",
+ "edition": "aksam",
+ "built": "2026-12-18T18:39:02+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Konsey onayladı: Elektrik vergisi iniyor",
+   "tag": "GÜNCELLEME",
+   "source": "Bundesregierung · Tagesspiegel (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: İki yürüyüş ve Uber Arena konseri",
+   "tag": "YARIN",
+   "source": "Berliner Kurier (VIZ) · berlin.de",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Organ bağışı kararını kayda geçirdin mi?",
+   "tag": "SORU",
+   "source": "AFP · dpa-AFX",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-18-aksam/03.jpg"
+  }
+ ]
+}

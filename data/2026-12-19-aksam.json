@@ -1,0 +1,44 @@
+{
+ "date": "19 Aralık 2026 · Cumartesi",
+ "iso": "2026-12-19",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "ice-kaza-potsdam-werder-aralik-2026",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "ICE kazası: Çarşamba'ya dek tren aksaması",
+   "body": "Gece yarısı Potsdam–Werder arasında bir hemzemin geçitte ICE bir otomobile çarptı; araçtaki 2 kişi öldü, trendeki yaklaşık 120 yolcu yara almadı. DB InfraGO'ya göre aksama muhtemelen 23 Aralık'a kadar sürecek.",
+   "etki": "Uzun yol trenleri şu an Wannsee ve Potsdam Hbf'de durmuyor. Potsdam için S-Bahn ya da RE kullan.",
+   "source": "ZDFheute (dpa/AFP) · NDR",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-19T18:18"
+  },
+  {
+   "key": "yarin-berlin-2026-12-20",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Dükkânlar açık, öğlene dek yağmur",
+   "body": "4. Advent Pazarı yılın son alışveriş pazarı: mağazalar 13:00–20:00 arası açılabilir, birçok AVM 18:00'de kapanıyor. DWD'ye göre öğlene kadar hafif yağmur, sonra açılma; hava 5–8 derece, gece don ve sis olabilir.",
+   "etki": "17:30'da Alte Försterei'de Union–Hoffenheim maçı var: Köpenick'te S-Bahn ve yollar dolu olabilir.",
+   "source": "Berliner Morgenpost · Tagesspiegel (dpa/DWD)",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-19T10:27"
+  },
+  {
+   "key": "noel-tatili-yolculuk-sekli-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Tatilde yola nasıl çıkıyorsun?",
+   "body": "Berlin'de okullar 23 Aralık'ta tatile giriyor. ADAC'a göre Noel trafiği bu hafta sonu başladı; yollarda en sakin günler 24 ve 25 Aralık. Seçenekler: tren, araba, uçak ya da Berlin'de kalmak.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "ADAC · mehr-schulferien.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-14T10:15"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "edition": "aksam",
+ "built": "2026-12-19T18:45:10+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "ICE kazası: Çarşamba'ya dek tren aksaması",
+   "tag": "ULAŞIM",
+   "source": "ZDFheute (dpa/AFP) · NDR",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Dükkânlar açık, öğlene dek yağmur",
+   "tag": "YARIN",
+   "source": "Berliner Morgenpost · Tagesspiegel (dpa/DWD)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Tatilde yola nasıl çıkıyorsun?",
+   "tag": "SORU",
+   "source": "ADAC · mehr-schulferien.de",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19-aksam/03.jpg"
+  }
+ ]
+}

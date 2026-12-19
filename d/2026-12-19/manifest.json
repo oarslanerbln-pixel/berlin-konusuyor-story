@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "edition": "sabah",
+ "built": "2026-12-19T07:06:02+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Breitscheidplatz saldırısının 10. yılı",
+   "tag": "ANMA",
+   "source": "SZ (dpa) · rbb",
+   "style": "prisma_xl",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Grip dalgası erken geldi, Covid de artıyor",
+   "tag": "SAĞLIK",
+   "source": "rbb24 · B.Z. (Lageso)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Başay-Yıldız cumhurbaşkanlığına aday",
+   "tag": "TOPLULUK",
+   "source": "Spiegel (dpa) · WELT · ZDFheute",
+   "style": "prisma_xl",
+   "sensitive": true,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-19/03.jpg"
+  }
+ ]
+}

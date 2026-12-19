@@ -1,0 +1,44 @@
+{
+ "date": "19 Aralık 2026 · Cumartesi",
+ "iso": "2026-12-19",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "breitscheidplatz-saldiri-10-yil-anma",
+   "update_of": null,
+   "tag": "ANMA",
+   "title": "Breitscheidplatz saldırısının 10. yılı",
+   "body": "Noel pazarına düzenlenen İslamcı saldırının üzerinden bugün 10 yıl geçti. Gedächtniskirche'de 18:30'da ekümenik anma var, Cumhurbaşkanı Steinmeier de katılıyor. 20:02'de çanlar çalacak, pazar o sırada duracak.",
+   "etki": "Akşam Breitscheidplatz çevresinde sıkı güvenlik önlemi bekle. Anma internetten de yayınlanacak.",
+   "source": "SZ (dpa) · rbb",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-19T03:30"
+  },
+  {
+   "key": "grip-covid-dalgasi-berlin-aralik-2026",
+   "update_of": null,
+   "tag": "SAĞLIK",
+   "title": "Grip dalgası erken geldi, Covid de artıyor",
+   "body": "Berlin'de geçen hafta 402 grip vakası bildirildi; bir önceki haftanın iki katından fazla. Covid vakası 471 ile gripten bile çok. Atık suda grip virüsü yüzde 61 arttı. Hekimler dalganın bu yıl erken başladığını söylüyor.",
+   "etki": "Toplu taşımada maske öneriliyor. En çok 75 yaş üstü ile 0–2 yaş arası bebekler etkileniyor.",
+   "source": "rbb24 · B.Z. (Lageso)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-18T17:56"
+  },
+  {
+   "key": "basay-yildiz-cumhurbaskani-adayligi-2027",
+   "update_of": null,
+   "tag": "TOPLULUK",
+   "title": "Başay-Yıldız cumhurbaşkanlığına aday",
+   "body": "Sol Parti, Steinmeier'in halefi için Frankfurtlu avukat Seda Başay-Yıldız'ı aday gösterdi. Başay-Yıldız, NSU davasında Enver Şimşek'in ailesini temsil etmişti. Seçim 30 Ocak'ta Federal Kurul'da yapılacak.",
+   "etki": "Cumhurbaşkanını halk değil, milletvekilleri ve eyalet delegelerinden oluşan Federal Kurul seçer.",
+   "source": "Spiegel (dpa) · WELT · ZDFheute",
+   "sources_n": 3,
+   "sensitive": true,
+   "published": "2026-12-18T07:51"
+  }
+ ]
+}

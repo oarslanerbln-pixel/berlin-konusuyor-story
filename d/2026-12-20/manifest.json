@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-20",
+ "edition": "sabah",
+ "built": "2026-12-20T07:09:43+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Yasağa rağmen Noel pazarında: Gözaltı",
+   "tag": "GÜVENLİK",
+   "source": "tagesschau (SWR/ARD) · rbb24",
+   "style": "prisma_xl",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-20/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-20/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Haftanın özeti: Kira, elektrik, AGG",
+   "tag": "ÖZET",
+   "source": "Tagesspiegel (dpa) · Bundesregierung · Bundestag · Spiegel (dpa)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-20/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-20/02.jpg"
+  }
+ ]
+}

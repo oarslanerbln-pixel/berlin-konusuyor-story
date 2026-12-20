@@ -1,0 +1,32 @@
+{
+ "date": "20 Aralık 2026 · Pazar",
+ "iso": "2026-12-20",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-islamist-gefahrder-noel-pazari-gozalti",
+   "update_of": null,
+   "tag": "GÜVENLİK",
+   "title": "Yasağa rağmen Noel pazarında: Gözaltı",
+   "body": "Polis, 44 Noel pazarına girmesi yasak olan 23 yaşındaki islamcı bir 'tehlikeli kişi'yi Reinickendorf'ta gözaltına aldı. ARD'ye göre Berlin ve Dortmund'da pazarlara gitmişti; hâkim 25 Aralık'a dek önleyici gözaltı verdi.",
+   "etki": "Polis Noel pazarlarında yüksek alarmda. Şüpheli bir durum görürsen polise bildir: 110.",
+   "source": "tagesschau (SWR/ARD) · rbb24",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-20T05:53"
+  },
+  {
+   "key": "haftanin-ozeti-2026-51",
+   "update_of": null,
+   "tag": "ÖZET",
+   "title": "Haftanın özeti: Kira, elektrik, AGG",
+   "body": "Meclis kira reformunu ve ayrımcılığa itiraz süresini 2'den 4 aya çıkaran AGG reformunu kabul etti. Federal Konsey elektrik vergisinin 1 Ocak'ta inmesini onayladı. Sol Parti, Seda Başay-Yıldız'ı cumhurbaşkanlığına aday gösterdi.",
+   "etki": "Elektrik faturan Ocak'tan biraz düşer. AGG yürürlüğe girince ayrımcılığa 4 ay içinde itiraz edebilirsin.",
+   "source": "Tagesspiegel (dpa) · Bundesregierung · Bundestag · Spiegel (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-18T12:04"
+  }
+ ]
+}

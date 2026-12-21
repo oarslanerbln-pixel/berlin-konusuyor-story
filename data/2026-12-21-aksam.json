@@ -1,0 +1,44 @@
+{
+ "date": "21 Aralık 2026 · Pazartesi",
+ "iso": "2026-12-21",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "gelir-vergisi-reformu-2027-ertelendi",
+   "update_of": null,
+   "tag": "VERGİ",
+   "title": "Vergi indirimi Ocak'a yetişmedi",
+   "body": "Gelir vergisi reformu yılbaşından önce yasalaşmadı. Ocak maaşında vergi 2026 tarifesiyle kesilecek; temel muafiyet planlanan 12.564 € yerine 12.348 €'da kalıyor. Reform geriye dönük gelebilir, Meclis tarihi belli değil.",
+   "etki": "Ocak'ta maaşından biraz fazla vergi kesilebilir; reform geriye dönük gelirse işveren bordroda düzeltir.",
+   "source": "Berliner Zeitung · The Local · BMF yazısı (brutto-zu-netto.de)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-21T16:56"
+  },
+  {
+   "key": "yarin-berlin-2026-12-22",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Çöp günü kayıyor, hava sisli",
+   "body": "BSR Noel nedeniyle toplamayı bir gün öne aldı: Salı'nın çöpü bugün alındı, Çarşamba'nınki yarın, Perşembe'ninki Çarşamba. DWD'ye göre yarın sis ve yer yer çisenti var, hava 3–6 derece.",
+   "etki": "Çöp günün Çarşamba ise konteyneri yarın sabah erkenden hazır et; Perşembe ise Çarşamba'ya göre ayarla.",
+   "source": "Berliner Zeitung (BSR) · berlinecho · Volksstimme (dpa/DWD)",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-21T06:22"
+  },
+  {
+   "key": "yilbasi-havai-fisek-yasak-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Yılbaşı fişeği: Berlin'de yasak olmalı mı?",
+   "body": "Bu yıl da Berlin genelinde havai fişek yasağı yok; kural federal yasada. Polis yalnızca belirli bölgeleri yasaklayabiliyor, geçen yıl Alexanderplatz ve Sonnenallee gibi. Hastaneler, itfaiye ve polis sendikası yasak istiyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Tagesspiegel (dpa) · meinmitte.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-11-22T11:45"
+  }
+ ]
+}

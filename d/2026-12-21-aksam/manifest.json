@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21",
+ "edition": "aksam",
+ "built": "2026-12-21T18:46:10+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Vergi indirimi Ocak'a yetişmedi",
+   "tag": "VERGİ",
+   "source": "Berliner Zeitung · The Local · BMF yazısı (brutto-zu-netto.de)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Çöp günü kayıyor, hava sisli",
+   "tag": "YARIN",
+   "source": "Berliner Zeitung (BSR) · berlinecho · Volksstimme (dpa/DWD)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Yılbaşı fişeği: Berlin'de yasak olmalı mı?",
+   "tag": "SORU",
+   "source": "Tagesspiegel (dpa) · meinmitte.de",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/03.jpg"
+  }
+ ]
+}

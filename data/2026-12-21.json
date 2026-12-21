@@ -1,0 +1,44 @@
+{
+ "date": "21 Aralık 2026 · Pazartesi",
+ "iso": "2026-12-21",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "bvg-tram-yedi-hat-kesinti-aralik-2026",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "Tramda 7 hat değişti, bazıları Mart'a dek",
+   "body": "M4, Mollstr. ile Marienkirche arası süresiz kapalı; Alexanderplatz üzerinden sapıyor. M1 ve 12 Am Kupfergraben'de 1 Şubat'a dek kesik, yerine otobüs var. M8, M17, 18 ve 27 Allee der Kosmonauten'de 1 Mart'a dek farklı güzergâhta.",
+   "etki": "Mitte, Lichtenberg ya da Marzahn'da tram kullanıyorsan yola çıkmadan BVG uygulamasına bak.",
+   "source": "Tagesspiegel (dpa) · Nordkurier (dpa) · BVG",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-21T07:40"
+  },
+  {
+   "key": "berlin-hava-noel-haftasi-ilik-2026",
+   "update_of": null,
+   "tag": "HAVA",
+   "title": "Noel'e dek ılık ve sisli, Çarşamba yağmur",
+   "body": "DWD'ye göre Noel'den önceki günlerde gündüz 3–6 derece, bol sis ve alçak bulut var. Çarşamba batıdan yağmur geliyor, arife günü 7–10 derece. Beyaz Noel beklenmiyor; gece −1'e inen yerlerde zemin kayganlaşabilir.",
+   "etki": "Sisli sabahlarda araçta ve bisiklette ışıkları yak, Çarşamba için şemsiyeni yanına al.",
+   "source": "Volksstimme (dpa/DWD) · Berliner Zeitung (DWD)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-21T06:22"
+  },
+  {
+   "key": "haftanin-takvimi-2026-52",
+   "update_of": null,
+   "tag": "TAKVİM",
+   "title": "Haftanın takvimi: tatil ve Noel",
+   "body": "Okullarda yarın son gün; tatil 23 Aralık–2 Ocak, dersler 4 Ocak Pazartesi başlıyor. Perşembe Noel arifesinde dükkânların çoğu 14.00 civarı kapanıyor. Cuma ve Cumartesi (25–26 Aralık) resmî tatil, mağazalar kapalı.",
+   "etki": "Büyük alışverişi Çarşamba akşamına kadar bitir; Perşembe öğleden sonra açık market bulmak zor.",
+   "source": "Berlin okul tatil takvimi · berlinauthority",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-21T07:50"
+  }
+ ]
+}

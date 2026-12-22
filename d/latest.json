@@ -1,41 +1,41 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "edition": "sabah",
- "built": "2026-12-21T07:09:24+00:00",
+ "built": "2026-12-22T07:10:24+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Tramda 7 hat değişti, bazıları Mart'a dek",
-   "tag": "ULAŞIM",
-   "source": "Tagesspiegel (dpa) · Nordkurier (dpa) · BVG",
+   "title": "Merz: AfD için ortak çalışma grubu yok",
+   "tag": "SİYASET",
+   "source": "ZDFheute · Deutschlandfunk · Spiegel",
    "style": "prisma_xl",
-   "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/01.jpg"
+   "sensitive": true,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Noel'e dek ılık ve sisli, Çarşamba yağmur",
-   "tag": "HAVA",
-   "source": "Volksstimme (dpa/DWD) · Berliner Zeitung (DWD)",
+   "title": "Tatil başlıyor: BER'de 840 bin yolcu",
+   "tag": "TATİL",
+   "source": "Tagesspiegel (dpa) · aviation.direct · hauptstadtecho",
    "style": "prisma_xl",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/02.jpg"
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Haftanın takvimi: tatil ve Noel",
-   "tag": "TAKVİM",
-   "source": "Berlin okul tatil takvimi · berlinauthority",
+   "title": "Berlin–Hannover: Tren sapması 2027'de de",
+   "tag": "ULAŞIM",
+   "source": "FAZ (dpa) · GN-Online (dpa)",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22/03.jpg"
   }
  ]
 }

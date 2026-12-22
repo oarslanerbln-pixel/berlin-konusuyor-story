@@ -1,0 +1,44 @@
+{
+ "date": "22 Aralık 2026 · Salı",
+ "iso": "2026-12-22",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "afd-yasak-calisma-grubu-merz-ret",
+   "update_of": null,
+   "tag": "SİYASET",
+   "title": "Merz: AfD için ortak çalışma grubu yok",
+   "body": "Federal Konsey'in istediği, AfD'yi yasaklama ihtimalini inceleyecek federal-eyalet çalışma grubunu Başbakan Merz reddetti. İçişleri Bakanı Dobrindt yerine bağımsız bir hâkim kurulu öneriyor. Eyaletler kendi yollarını arıyor.",
+   "etki": "Parti yasağına yalnızca Anayasa Mahkemesi karar verebilir; şu an yapılmış bir yasak başvurusu yok.",
+   "source": "ZDFheute · Deutschlandfunk · Spiegel",
+   "sources_n": 3,
+   "sensitive": true,
+   "published": "2026-12-22T05:00"
+  },
+  {
+   "key": "ber-tatil-yogunlugu-noel-2026",
+   "update_of": null,
+   "tag": "TATİL",
+   "title": "Tatil başlıyor: BER'de 840 bin yolcu",
+   "body": "Bugün okullarda son gün. BER, 22 Aralık–3 Ocak arasında yaklaşık 840 bin yolcu ve 5.300 uçuş bekliyor; en yoğun gün 76 bin yolcuyla 3 Ocak. En sık gidilen ülkeler arasında İspanya, İngiltere ve Türkiye var.",
+   "etki": "Türkiye'ye uçuyorsan online check-in yap, terminale erken git; 3 Ocak dönüşünde kalabalığa hazır ol.",
+   "source": "Tagesspiegel (dpa) · aviation.direct · hauptstadtecho",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-17T11:55"
+  },
+  {
+   "key": "berlin-hannover-tren-sapma-2027",
+   "update_of": null,
+   "tag": "ULAŞIM",
+   "title": "Berlin–Hannover: Tren sapması 2027'de de",
+   "body": "Hat yenilenirken trenler Magdeburg–Braunschweig üzerinden sapıyor, yolculuk yaklaşık 80 dakika uzuyor. Bakanlık verisine göre bu rotada günde toplam 11 günlük gecikme birikiyor. Paralel hat 2027'de de hazır olmayacak.",
+   "etki": "Batı'ya trenle gideceksen 1,5 saat ek süre planla, aktarmalarda tampon bırak. Çalışmalar Aralık 2027'ye dek.",
+   "source": "FAZ (dpa) · GN-Online (dpa)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22T06:47"
+  }
+ ]
+}

@@ -1,41 +1,41 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "edition": "aksam",
- "built": "2026-12-21T18:46:10+00:00",
+ "built": "2026-12-22T18:46:05+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Vergi indirimi Ocak'a yetişmedi",
-   "tag": "VERGİ",
-   "source": "Berliner Zeitung · The Local · BMF yazısı (brutto-zu-netto.de)",
+   "title": "Berlin koalisyonu: Sözleşme 4 Ocak'ta",
+   "tag": "SİYASET",
+   "source": "SZ (dpa) · taz",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Çöp günü kayıyor, hava sisli",
+   "title": "Yarın: Gri ve yağmurlu, gece rüzgâr artıyor",
    "tag": "YARIN",
-   "source": "Berliner Zeitung (BSR) · berlinecho · Volksstimme (dpa/DWD)",
-   "style": "neon",
-   "sensitive": false,
-   "sources_n": 3,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/02.jpg"
-  },
-  {
-   "idx": 3,
-   "title": "Yılbaşı fişeği: Berlin'de yasak olmalı mı?",
-   "tag": "SORU",
-   "source": "Tagesspiegel (dpa) · meinmitte.de",
+   "source": "OAZ (DWD) · wetter.net (ADAC)",
    "style": "neon",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-21-aksam/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Berlin'de park ücreti artmalı mı?",
+   "tag": "SORU",
+   "source": "t-online · DUH · ZEIT (dpa)",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/03.jpg"
   }
  ]
 }

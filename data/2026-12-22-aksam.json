@@ -1,0 +1,44 @@
+{
+ "date": "22 Aralık 2026 · Salı",
+ "iso": "2026-12-22",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-koalisyon-rgr",
+   "update_of": null,
+   "tag": "SİYASET",
+   "title": "Berlin koalisyonu: Sözleşme 4 Ocak'ta",
+   "body": "Linke, Yeşiller ve SPD koalisyon sözleşmesini 4 Ocak'ta açıklamayı hedefliyor. SPD ve Linke üyeleri 4–19 Ocak'ta dijital oy verecek, Yeşiller 16 Ocak'ta kurultayda karar veriyor. SPD içinde ittifaka karşı çıkanlar da var.",
+   "etki": "Yeni hükümet için üye oyları belirleyici; sonuç en erken 19 Ocak'tan sonra netleşir.",
+   "source": "SZ (dpa) · taz",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22T14:31"
+  },
+  {
+   "key": "yarin-berlin-2026-12-23",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Gri ve yağmurlu, gece rüzgâr artıyor",
+   "body": "DWD'ye göre Çarşamba gri geçiyor: sabah 2, gün içinde 5 derece, sonra yer yer hafif yağmur. Gece rüzgâr belirgin güçleniyor, sert esintiler mümkün. ADAC 23 Aralık'ı Noel öncesi en yoğun trafik günlerinden sayıyor.",
+   "etki": "Arabayla yola çıkacaksan erken çık, akşam köprülerde yan rüzgâra dikkat et; şemsiyeni unutma.",
+   "source": "OAZ (DWD) · wetter.net (ADAC)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22T15:18"
+  },
+  {
+   "key": "berlin-park-ucreti-duh-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Berlin'de park ücreti artmalı mı?",
+   "body": "Çevre örgütü DUH 104 kenti karşılaştırdı: Berlin'de sokakta bir saat park 2–4 euro. En pahalısı Stuttgart (6,40 €'ya kadar), Homburg'da ücretsiz. DUH, bir saatlik parkın otobüs-tren tek biletinden ucuz olmamasını istiyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "t-online · DUH · ZEIT (dpa)",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-22T19:38"
+  }
+ ]
+}

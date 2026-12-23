@@ -1,41 +1,41 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "edition": "aksam",
- "built": "2026-12-22T18:46:05+00:00",
+ "built": "2026-12-23T18:41:24+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Berlin koalisyonu: Sözleşme 4 Ocak'ta",
-   "tag": "SİYASET",
-   "source": "SZ (dpa) · taz",
+   "title": "Yılbaşı: 3 yasak bölge belli oldu",
+   "tag": "GÜNCELLEME",
+   "source": "rbb24 (Amtsblatt Berlin) · BA Lichtenberg",
    "style": "neon",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/01.jpg"
+   "sources_n": 1,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Gri ve yağmurlu, gece rüzgâr artıyor",
+   "title": "Yarın: Yağmurlu arife, akşam S-Bahn seyrek",
    "tag": "YARIN",
-   "source": "OAZ (DWD) · wetter.net (ADAC)",
-   "style": "neon",
-   "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/02.jpg"
-  },
-  {
-   "idx": 3,
-   "title": "Berlin'de park ücreti artmalı mı?",
-   "tag": "SORU",
-   "source": "t-online · DUH · ZEIT (dpa)",
+   "source": "t-online (DWD) · Berliner Kurier (DWD) · BerlinMagazine",
    "style": "neon",
    "sensitive": false,
    "sources_n": 3,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-22-aksam/03.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Sınır kontrolleri gevşiyor: Doğru mu?",
+   "tag": "SORU",
+   "source": "rbb24 · Merkur",
+   "style": "neon",
+   "sensitive": true,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/03.jpg"
   }
  ]
 }

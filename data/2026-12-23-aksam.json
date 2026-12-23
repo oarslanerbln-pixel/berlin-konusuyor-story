@@ -1,0 +1,44 @@
+{
+ "date": "23 Aralık 2026 · Çarşamba",
+ "iso": "2026-12-23",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-yilbasi-yasak-bolgeler-2026",
+   "update_of": "yilbasi-havai-fisek-yasak-soru-2026",
+   "tag": "GÜNCELLEME",
+   "title": "Yılbaşı: 3 yasak bölge belli oldu",
+   "body": "Polis bugün yılbaşı gecesi yasak bölgelerini açıkladı: Alexanderplatz, Sonnenallee ve çevresi, ilk kez Märkisches Viertel. 31 Aralık 18.00'den 1 Ocak 06.00'ya dek fişek, bıçak ve silah yasak; maytap serbest.",
+   "etki": "Sonnenallee'de kutlayacaksan fişek ve bıçak getirme; birçok ilçede fişek yalnız 18–06 arası serbest.",
+   "source": "rbb24 (Amtsblatt Berlin) · BA Lichtenberg",
+   "sources_n": 1,
+   "sensitive": false,
+   "published": "2026-12-23T18:45"
+  },
+  {
+   "key": "yarin-berlin-2026-12-24",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Yağmurlu arife, akşam S-Bahn seyrek",
+   "body": "DWD: Perşembe bulutlu, zaman zaman yağmur, 7–9 derece, yer yer sert rüzgâr. BVG çoğunlukla Cumartesi tarifesinde. S-Bahn 17.00'den sonra çoğu hatta 20 dakikada bir, Ringbahn 10 dakikada bir; gece sefer var.",
+   "etki": "Akşam ziyarete gideceksen dönüşü önceden planla; 25–26 Aralık'ta Pazar tarifesi geçerli.",
+   "source": "t-online (DWD) · Berliner Kurier (DWD) · BerlinMagazine",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-23T08:39"
+  },
+  {
+   "key": "sinir-kontrolleri-gevsiyor-soru-2027",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Sınır kontrolleri gevşiyor: Doğru mu?",
+   "body": "İçişleri Bakanlığı Ocak'tan itibaren sınırlarda sabit kontrolleri azaltıp 30 km'lik bölgede seyyar denetime ağırlık veriyor; gerekçe azalan iltica başvuruları. Yaklaşık 12 bin federal polis görevde kalıyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "rbb24 · Merkur",
+   "sources_n": 2,
+   "sensitive": true,
+   "published": "2026-12-23T08:32"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "date": "23 Aralık 2026 · Çarşamba",
+ "iso": "2026-12-23",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "telefonla-rapor-kaldirilmasi-2027",
+   "update_of": null,
+   "tag": "ÇALIŞMA",
+   "title": "Telefonla rapor Ocak'ta da şimdilik geçerli",
+   "body": "Hükümet Temmuz'da telefonla hastalık raporunu kaldırmaya karar vermişti, ama düzenleme hâlâ çıkmadı. Sağlık Bakanlığı: Yeni kural gelene dek mevcut kurallar geçerli. Hekimler birliği KBV belirsizliği eleştiriyor.",
+   "etki": "1 Ocak'tan sonra da doktorunu arayıp rapor alabilirsin; raporu kaçıncı gün vereceğin sözleşmene bağlı.",
+   "source": "tagesschau · Deutschlandfunk (BR)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22T12:14"
+  },
+  {
+   "key": "noel-alisveris-saatleri-berlin-2026",
+   "update_of": null,
+   "tag": "BERLİN",
+   "title": "Yarın marketler en geç 14'te kapanıyor",
+   "body": "Berlin'de dükkânlar 24 Aralık'ta yasa gereği en geç 14.00'e dek açık; Aldi, Rewe ve Penny 13.00'te kapatabilir. 25–27 Aralık'ta çoğu kapalı. Hbf, Ostbahnhof, Südkreuz, Zoo ve Lichtenberg istasyonlarındaki marketler açık.",
+   "etki": "Büyük alışverişi bugün bitir; bayram günlerinde nöbetçi eczaneyi akberlin.de'den bul.",
+   "source": "rbb24 · Berliner Morgenpost",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-23T06:24"
+  },
+  {
+   "key": "bsv-hurturkel-yeniden-kurulus",
+   "update_of": null,
+   "tag": "TOPLULUK",
+   "title": "Hürtürkel kapandı, yeniden kuruluyor",
+   "body": "Vergi borcu ve reddedilen iflas başvurusu sonrası Kasım'da feshedilen Neuköllnlü BSV Hürtürkel yeni dernek kuruyor. Başkan Hamit Örs, sezonun ikinci yarısında yeniden BFV'ye kayıt hedefliyor. 25 takım ligden çıkarılmıştı.",
+   "etki": "600'ü aşkın üye ve 19 genç takımı etkiliyor; çocuğun orada oynuyorsa kulüpten yeni kayıt bilgisini iste.",
+   "source": "rbb24 · FuPa",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22T21:24"
+  }
+ ]
+}

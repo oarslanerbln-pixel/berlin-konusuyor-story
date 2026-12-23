@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "edition": "sabah",
+ "built": "2026-12-23T07:08:00+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Telefonla rapor Ocak'ta da şimdilik geçerli",
+   "tag": "ÇALIŞMA",
+   "source": "tagesschau · Deutschlandfunk (BR)",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın marketler en geç 14'te kapanıyor",
+   "tag": "BERLİN",
+   "source": "rbb24 · Berliner Morgenpost",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Hürtürkel kapandı, yeniden kuruluyor",
+   "tag": "TOPLULUK",
+   "source": "rbb24 · FuPa",
+   "style": "prisma_xl",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/03.jpg"
+  }
+ ]
+}

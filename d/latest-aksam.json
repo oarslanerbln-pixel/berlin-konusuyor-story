@@ -1,41 +1,41 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "edition": "aksam",
- "built": "2026-12-23T18:41:24+00:00",
+ "built": "2026-12-24T18:44:44+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Yılbaşı: 3 yasak bölge belli oldu",
+   "title": "ICE kazası: Potsdam hattı yeniden açık",
    "tag": "GÜNCELLEME",
-   "source": "rbb24 (Amtsblatt Berlin) · BA Lichtenberg",
+   "source": "rbb24 (DB) · Berliner Morgenpost",
    "style": "neon",
    "sensitive": false,
-   "sources_n": 1,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/01.jpg"
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın: Yağmurlu arife, akşam S-Bahn seyrek",
+   "title": "Yarın: Sisli, yağmurlu Noel; Pazar tarifesi",
    "tag": "YARIN",
-   "source": "t-online (DWD) · Berliner Kurier (DWD) · BerlinMagazine",
+   "source": "rbb24 (DWD) · Berliner Zeitung",
    "style": "neon",
    "sensitive": false,
    "sources_n": 3,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/02.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Sınır kontrolleri gevşiyor: Doğru mu?",
+   "title": "Yeni büyükelçi: Konsolosluk hizmeti iyi mi?",
    "tag": "SORU",
-   "source": "rbb24 · Merkur",
+   "source": "Hürriyet · Arti49 · Medya Avusturya",
    "style": "neon",
-   "sensitive": true,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23-aksam/03.jpg"
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/03.jpg"
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "edition": "aksam",
+ "built": "2026-12-24T18:44:44+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "ICE kazası: Potsdam hattı yeniden açık",
+   "tag": "GÜNCELLEME",
+   "source": "rbb24 (DB) · Berliner Morgenpost",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: Sisli, yağmurlu Noel; Pazar tarifesi",
+   "tag": "YARIN",
+   "source": "rbb24 (DWD) · Berliner Zeitung",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Yeni büyükelçi: Konsolosluk hizmeti iyi mi?",
+   "tag": "SORU",
+   "source": "Hürriyet · Arti49 · Medya Avusturya",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24-aksam/03.jpg"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "date": "24 Aralık 2026 · Perşembe",
+ "iso": "2026-12-24",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "ice-kaza-potsdam-hat-acildi-2026",
+   "update_of": "ice-kaza-potsdam-werder-aralik-2026",
+   "tag": "GÜNCELLEME",
+   "title": "ICE kazası: Potsdam hattı yeniden açık",
+   "body": "Golm'deki ICE kazasının ardından onarım bitti: DB'ye göre Potsdam–Werder arası trenler bu sabahtan beri planlı işliyor. ICE'ler yine Potsdam Hbf, Wannsee ve Zoo'da duruyor; sapma kaynaklı gecikmeler sona erdi.",
+   "etki": "Tatil dönüşünde Zoo ya da Wannsee'den ICE'ye binebilirsin; yola çıkmadan DB uygulamasına bak.",
+   "source": "rbb24 (DB) · Berliner Morgenpost",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-24T09:42"
+  },
+  {
+   "key": "yarin-berlin-2026-12-25",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: Sisli, yağmurlu Noel; Pazar tarifesi",
+   "body": "DWD: 1. Noel günü yoğun bulut, sabah sis, ara ara yağmur, 7–10 derece. BVG ve S-Bahn Pazar tarifesinde, gece de kesintisiz. Acil olmayan hastalıkta 116 117; KV acil muayenehaneleri genelde 9–21 açık.",
+   "etki": "Marketler kapalı; Hbf, Friedrichstraße, Südkreuz garlarında açık. Nöbetçi eczane: 0800 00 22 8 33.",
+   "source": "rbb24 (DWD) · Berliner Zeitung",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-24T09:43"
+  },
+  {
+   "key": "berlin-buyukelci-lutem-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Yeni büyükelçi: Konsolosluk hizmeti iyi mi?",
+   "body": "Dışişleri Bakanı Fidan'ın yeni atamalarında Beyrut Büyükelçisi Murat Lütem Berlin'e geliyor; Gökhan Turan görev süresi dolmadan Viyana'ya geçiyor. Pasaport ve nüfus işleri ise başkonsolosluklarda yürüyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Hürriyet · Arti49 · Medya Avusturya",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-24T09:07"
+  }
+ ]
+}

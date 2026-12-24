@@ -1,41 +1,41 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "edition": "sabah",
- "built": "2026-12-23T07:08:00+00:00",
+ "built": "2026-12-24T07:04:36+00:00",
  "needs_approval": true,
  "items": [
   {
    "idx": 1,
-   "title": "Telefonla rapor Ocak'ta da şimdilik geçerli",
-   "tag": "ÇALIŞMA",
-   "source": "tagesschau · Deutschlandfunk (BR)",
+   "title": "RKI: Covid ve grip vakaları hızla artıyor",
+   "tag": "GÜNCELLEME",
+   "source": "tagesschau · RKI haftalık raporu",
    "style": "prisma_xl",
    "sensitive": false,
    "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/01.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/01.jpg"
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/01.jpg"
   },
   {
    "idx": 2,
-   "title": "Yarın marketler en geç 14'te kapanıyor",
+   "title": "Robotaksiler 2027 baharında Berlin'de",
    "tag": "BERLİN",
-   "source": "rbb24 · Berliner Morgenpost",
+   "source": "rbb24 · eletric-vehicles.com · Gasgoo",
    "style": "prisma_xl",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/02.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/02.jpg"
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/02.jpg"
   },
   {
    "idx": 3,
-   "title": "Hürtürkel kapandı, yeniden kuruluyor",
-   "tag": "TOPLULUK",
-   "source": "rbb24 · FuPa",
+   "title": "Türkiye'de asgari ücret net 36.521 TL",
+   "tag": "TÜRKİYE",
+   "source": "DW Türkçe · Hürriyet · Investing.com",
    "style": "prisma_xl",
    "sensitive": false,
-   "sources_n": 2,
-   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/03.mp4",
-   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-23/03.jpg"
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-24/03.jpg"
   }
  ]
 }

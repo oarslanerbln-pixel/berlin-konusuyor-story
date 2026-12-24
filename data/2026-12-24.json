@@ -1,0 +1,44 @@
+{
+ "date": "24 Aralık 2026 · Perşembe",
+ "iso": "2026-12-24",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "rki-grip-covid-artis-kw51-2026",
+   "update_of": "grip-covid-dalgasi-berlin-aralik-2026",
+   "tag": "GÜNCELLEME",
+   "title": "RKI: Covid ve grip vakaları hızla artıyor",
+   "body": "RKI'nin yeni haftalık raporu: Covid tahmini bir haftada 100 bin kişide 600'den 900'e çıktı. Grip dalgası 7 Aralık haftasında başladı. Geçen hafta Almanya'da yaklaşık 8,4 milyon yeni solunum yolu hastalığı görüldü.",
+   "etki": "Noel ziyaretinde ateşin ya da öksürüğün varsa evde kal; yaşlı ve kronik hasta yakınlarını koru.",
+   "source": "tagesschau · RKI haftalık raporu",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-23T13:31"
+  },
+  {
+   "key": "berlin-robotaksi-test-2027",
+   "update_of": null,
+   "tag": "BERLİN",
+   "title": "Robotaksiler 2027 baharında Berlin'de",
+   "body": "Uber, Verne ve Pony.ai, 2027 baharında Berlin'de sürücüsüz araç testine başlıyor; haritalama sürüyor. Önce merkez, sonra Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg ve Tempelhof-Schöneberg. Senato projeyi destekliyor.",
+   "etki": "Bu ilçelerde test araçlarını görebilirsin; testler ticari değil, ücretli yolculuk için tarih yok.",
+   "source": "rbb24 · eletric-vehicles.com · Gasgoo",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-23T09:08"
+  },
+  {
+   "key": "turkiye-asgari-ucret-2027",
+   "update_of": null,
+   "tag": "TÜRKİYE",
+   "title": "Türkiye'de asgari ücret net 36.521 TL",
+   "body": "Türkiye'de 2027 asgari ücreti yüzde 30 artışla net 36.521 TL, brüt 42.966 TL oldu; işçi temsilcileri görüşmeye katılmadı. Borçlanma, isteğe bağlı sigorta ve Bağ-Kur primleri de buna bağlı olarak artıyor.",
+   "etki": "Türkiye'de borçlanma ya da isteğe bağlı sigorta ödüyorsan 1 Ocak'tan tutarlar yükseliyor.",
+   "source": "DW Türkçe · Hürriyet · Investing.com",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-23T13:37"
+  }
+ ]
+}

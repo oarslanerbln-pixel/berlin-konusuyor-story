@@ -1,0 +1,44 @@
+{
+ "date": "25 Aralık 2026 · Cuma",
+ "iso": "2026-12-25",
+ "edition": "sabah",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "steinmeier-son-noel-konusmasi-2026",
+   "update_of": null,
+   "tag": "ALMANYA",
+   "title": "Steinmeier'in son Noel konuşması bu akşam",
+   "body": "Cumhurbaşkanı Steinmeier görevdeki son Noel konuşmasını bu akşam yapıyor. Önceden dağıtılan metinde Avrupa'yla iş birliği, nefrete karşı minnet ve gönüllülerin demokrasiye katkısı öne çıkıyor; çeşitliliği güç olarak anıyor.",
+   "etki": "ZDF'de ~19:10, ARD'de ~20:10 izleyebilirsin; sonra Mediathek'te de bulunur.",
+   "source": "dts (FinanzNachrichten) · Joyn (ZDF/ARD)",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-24T00:06"
+  },
+  {
+   "key": "hafta-sonu-berlin-noel-pazarlari-2026",
+   "update_of": null,
+   "tag": "HAFTA SONU",
+   "title": "Hafta sonu: Hangi Noel pazarları açık?",
+   "body": "Alexanderplatz ve Potsdamer Platz pazarları Cumartesi son kez açık. Charlottenburg Sarayı Pazar'a, Gendarmenmarkt 31 Aralık'a, Kızıl Belediye önündeki pazar 3 Ocak'a dek sürüyor. Potsdamer Platz buz pisti 10 Ocak'a dek açık.",
+   "etki": "26–27 Aralık'ta dükkânlar kapalı; pazarların çoğu öğlen açılıyor, toplu taşımayla git.",
+   "source": "visitBerlin (kentin resmî tanıtım kurumu)",
+   "sources_n": 1,
+   "sensitive": false,
+   "published": "2026-12-21"
+  },
+  {
+   "key": "ocak-2027-yasal-degisiklikler",
+   "update_of": null,
+   "tag": "PARA",
+   "title": "1 Ocak'tan: Asgari ücret 14,60 euro",
+   "body": "Yeni yılda asgari ücret saatte 13,90'dan 14,60 euroya, Minijob sınırı aylık 633 euroya çıkıyor. Deutschlandticket 63'ten 66,80 euroya yükseliyor. 2002–2004 arasında verilen ehliyetler 19 Ocak'a dek değiştirilmeli.",
+   "etki": "Ocak bordronu kontrol et; ehliyetin 2002–2004 tarihliyse değişim randevusunu hemen al.",
+   "source": "Bundesregierung · bahn.de",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-22"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "date": "25 Aralık 2026 · Cuma",
+ "iso": "2026-12-25",
+ "edition": "aksam",
+ "needs_approval": true,
+ "items": [
+  {
+   "key": "berlin-koalisyon-butce-vergi-eralp",
+   "update_of": "berlin-koalisyon-rgr",
+   "tag": "GÜNCELLEME",
+   "title": "Koalisyon: Eralp'ten vergi ve harç sinyali",
+   "body": "Yeni: Muhtemel Belediye Başkanı Elif Eralp (Linke), bütçe açığı için bazı vergi ve harçların artması, harcamaların da kısılması gerektiğini söyledi. Bütçede uzlaşı yok; sözleşme 4 Ocak'ta, başkan seçimi 21 Ocak'ta bekleniyor.",
+   "etki": "Hangi vergi ve harçların artacağı henüz belli değil; 4 Ocak'taki koalisyon sözleşmesini takip et.",
+   "source": "dpa (Tagesspiegel) · Deutschlandfunk · Arti49",
+   "sources_n": 3,
+   "sensitive": false,
+   "published": "2026-12-25T13:37"
+  },
+  {
+   "key": "yarin-berlin-2026-12-26",
+   "update_of": null,
+   "tag": "YARIN",
+   "title": "Yarın: 2. Noel günü gri, 12 dereceye dek",
+   "body": "DWD: Cumartesi çok bulutlu, yer yer çisenti, 10–12 derece, hafif rüzgâr. Pazar sabah hafif yağmur, öğlene doğru tek tük rüzgâr darbeleri. BVG ve S-Bahn yarın Pazar tarifesinde; S-Bahn geceleri kesintisiz.",
+   "etki": "Resmî tatil: Dükkânlar kapalı, seferler seyrek. Yola çıkmadan önce fazladan zaman ayır.",
+   "source": "DWD · BerlinMagazine",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-25T18:43"
+  },
+  {
+   "key": "berlin-ilce-baskani-emekli-maasi-soru-2026",
+   "update_of": null,
+   "tag": "SORU",
+   "title": "Eski ilçe başkanlarına erken emeklilik?",
+   "body": "Berlin'de ilçe belediye başkanları ve ilçe yöneticileri 8 yıl görevden sonra yaş sınırı olmadan emekli maaşı alabiliyor. 40'lı yaşlardaki iki başkana ayda 4.000 eurodan fazla düşüyor. Evers ve Hikel reform istiyor.",
+   "etki": "Ankete katıl / cevabını DM'den yaz",
+   "source": "Tagesspiegel (dpa) · Arti49",
+   "sources_n": 2,
+   "sensitive": false,
+   "published": "2026-12-25T11:09"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "edition": "aksam",
+ "built": "2026-12-25T18:40:23+00:00",
+ "needs_approval": true,
+ "items": [
+  {
+   "idx": 1,
+   "title": "Koalisyon: Eralp'ten vergi ve harç sinyali",
+   "tag": "GÜNCELLEME",
+   "source": "dpa (Tagesspiegel) · Deutschlandfunk · Arti49",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 3,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/01.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/01.jpg"
+  },
+  {
+   "idx": 2,
+   "title": "Yarın: 2. Noel günü gri, 12 dereceye dek",
+   "tag": "YARIN",
+   "source": "DWD · BerlinMagazine",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/02.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/02.jpg"
+  },
+  {
+   "idx": 3,
+   "title": "Eski ilçe başkanlarına erken emeklilik?",
+   "tag": "SORU",
+   "source": "Tagesspiegel (dpa) · Arti49",
+   "style": "neon",
+   "sensitive": false,
+   "sources_n": 2,
+   "video_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/03.mp4",
+   "poster_url": "https://oarslanerbln-pixel.github.io/berlin-konusuyor-story/d/2026-12-25-aksam/03.jpg"
+  }
+ ]
+}
